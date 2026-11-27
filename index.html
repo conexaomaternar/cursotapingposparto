@@ -1,1658 +1,1548 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Formação presencial em Taping Pós-Parto em São Paulo. Um dia inteiro de prática supervisionada com Thainá, pioneira da técnica. Aprenda com segurança e saia preparada para faturar.">
-    <title>Formação Presencial Taping Pós-Parto — São Paulo | Conexão Maternar</title>
-    <link rel="icon" type="image/png" href="favicon-taping.png">
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Archivo:wght@400;600;700&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
-    
-    <style>
-        /* ============= VARIÁVEIS CSS ============= */
-        :root {
-            --marrom-escuro: #3E2723;
-            --marrom-medio: #6F4E37;
-            --marrom-claro: #A67B5B;
-            --off-white: #FAF6F1;
-            --cta-verde: #2F6844;
-            --cta-verde-hover: #1F4D33;
-            --texto-corpo: #2B1810;
-            --fundo-alt: #EBE0D4;
-            --fundo-alt2: #D4C4B0;
-        }
-
-        /* ============= RESET & BASE ============= */
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        html {
-            scroll-behavior: smooth;
-        }
-
-        body {
-            font-family: 'Jost', sans-serif;
-            font-weight: 400;
-            font-size: 16px;
-            line-height: 1.6;
-            color: var(--texto-corpo);
-            background-color: var(--off-white);
-            overflow-x: hidden;
-        }
-
-        /* ============= TIPOGRAFIA ============= */
-        h1, h2, h3 {
-            font-family: 'Playfair Display', serif;
-            font-weight: 400;
-            letter-spacing: -0.5px;
-            color: var(--marrom-escuro);
-            line-height: 1.2;
-        }
-
-        h1 {
-            font-size: clamp(28px, 6vw, 48px);
-            margin-bottom: 1rem;
-            font-style: normal;
-        }
-
-        h2 {
-            font-size: clamp(24px, 5vw, 42px);
-            margin-bottom: 1.5rem;
-            font-style: normal;
-        }
-
-        h3 {
-            font-family: 'Archivo', sans-serif;
-            font-weight: 600;
-            font-size: 20px;
-            margin-bottom: 0.8rem;
-            color: var(--marrom-escuro);
-        }
-
-        p {
-            margin-bottom: 1.2rem;
-            font-size: 16px;
-            line-height: 1.7;
-        }
-
-        /* ============= CONTAINER & SPACING ============= */
-        section {
-            padding: 3rem 20px;
-        }
-
-        .container {
-            max-width: 1140px;
-            margin: 0 auto;
-        }
-
-        .small-spacing {
-            padding: 2.5rem 20px;
-        }
-
-        /* ============= HEADER ============= */
-        header {
-            background-color: var(--marrom-escuro);
-            padding: 1rem 20px;
-            position: sticky;
-            top: 0;
-            z-index: 100;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
-        }
-
-        header .container {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .header-title {
-            font-family: 'Playfair Display', serif;
-            font-size: 20px;
-            font-weight: 400;
-            color: var(--off-white);
-            letter-spacing: -0.5px;
-        }
-
-        .header-instagram {
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
-
-        .header-instagram a {
-            display: flex;
-            align-items: center;
-            text-decoration: none;
-            transition: opacity 0.3s ease;
-        }
-
-        .header-instagram a:hover {
-            opacity: 0.7;
-        }
-
-        .instagram-icon {
-            width: 20px;
-            height: 20px;
-            stroke: var(--off-white);
-        }
-
-        /* ============= BOTÃO FLUTUANTE WHATSAPP ============= */
-        .whatsapp-btn {
-            position: fixed;
-            bottom: 2rem;
-            right: 2rem;
-            width: 56px;
-            height: 56px;
-            border-radius: 50%;
-            background-color: #25D366;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            box-shadow: 0 4px 12px rgba(37, 211, 102, 0.3);
-            cursor: pointer;
-            z-index: 999;
-            text-decoration: none;
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-        }
-
-        .whatsapp-btn:hover {
-            transform: scale(1.1);
-            box-shadow: 0 6px 16px rgba(37, 211, 102, 0.4);
-        }
-
-        .whatsapp-icon {
-            width: 28px;
-            height: 28px;
-            fill: white;
-        }
-
-        /* ============= CTA BUTTONS ============= */
-        .btn-cta {
-            display: inline-block;
-            padding: 16px 32px;
-            min-height: 48px;
-            background-color: var(--cta-verde);
-            color: white;
-            text-decoration: none;
-            border-radius: 10px;
-            font-family: 'Archivo', sans-serif;
-            font-weight: 600;
-            font-size: 16px;
-            text-align: center;
-            border: none;
-            cursor: pointer;
-            transition: background-color 0.3s ease, transform 0.2s ease;
-            letter-spacing: 0.5px;
-        }
-
-        .btn-cta:hover {
-            background-color: var(--cta-verde-hover);
-            transform: translateY(-2px);
-        }
-
-        .btn-cta-full {
-            display: block;
-            width: 100%;
-        }
-
-        /* ============= SEÇÃO 1 - HERO ============= */
-        .hero {
-            background-color: var(--off-white);
-            padding: 2.5rem 20px;
-        }
-
-        .hero-tag {
-            font-family: 'Archivo', sans-serif;
-            font-weight: 700;
-            font-size: 12px;
-            color: var(--marrom-medio);
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            margin-bottom: 1rem;
-            display: inline-block;
-        }
-
-        .hero-content {
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 2rem;
-            align-items: center;
-        }
-
-        .hero-text h1 {
-            font-size: clamp(24px, 5vw, 40px);
-            margin-bottom: 1.2rem;
-        }
-
-        .hero-subheadline {
-            font-size: 18px;
-            line-height: 1.8;
-            margin-bottom: 1.5rem;
-            color: var(--texto-corpo);
-            font-weight: 500;
-        }
-
-        .hero-badges {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 1rem;
-            margin-bottom: 2rem;
-            margin-top: 1.5rem;
-        }
-
-        .badge {
-            background-color: var(--marrom-claro);
-            color: white;
-            padding: 8px 14px;
-            border-radius: 20px;
-            font-size: 13px;
-            font-family: 'Jost', sans-serif;
-            font-weight: 500;
-        }
-
-        .hero-image {
-            width: 100%;
-            max-width: 100%;
-            border-radius: 12px;
-            overflow: hidden;
-        }
-
-        .hero-image img {
-            width: 100%;
-            height: auto;
-            display: block;
-        }
-
-        @media (min-width: 768px) {
-            .hero-content {
-                grid-template-columns: 1fr 1fr;
-                gap: 3rem;
-            }
-
-            .hero-image {
-                order: 2;
-            }
-
-            .hero-text {
-                order: 1;
-            }
-        }
-
-        /* ============= SEÇÃO 2 - IDENTIFICAÇÃO ============= */
-        .identificacao {
-            background-color: var(--fundo-alt);
-            padding: 2.5rem 20px;
-        }
-
-        .identificacao h2 {
-            margin-bottom: 1.5rem;
-        }
-
-        .identificacao p {
-            font-size: 16px;
-        }
-
-        .identificacao ul {
-            list-style: none;
-            margin: 1.5rem 0;
-            padding: 0;
-        }
-
-        .identificacao li {
-            padding-left: 28px;
-            position: relative;
-            margin-bottom: 0.8rem;
-            font-size: 16px;
-        }
-
-        .identificacao li:before {
-            content: "●";
-            position: absolute;
-            left: 0;
-            color: var(--marrom-medio);
-            font-size: 20px;
-        }
-
-        .identificacao-destaque {
-            background-color: rgba(62, 39, 35, 0.04);
-            padding: 1.5rem;
-            border-left: 4px solid var(--marrom-escuro);
-            border-radius: 8px;
-            margin: 1.5rem 0;
-            font-size: 18px;
-            font-weight: 500;
-            color: var(--marrom-escuro);
-        }
-
-        /* ============= SEÇÃO 3 - DIFERENÇA ENTRE SABER E CONFIAR ============= */
-        .diferenca {
-            background-color: var(--off-white);
-            padding: 2.5rem 20px;
-        }
-
-        /* ============= SEÇÃO 4 - TRANSFORMAÇÃO ============= */
-        .transformacao {
-            background-color: var(--fundo-alt2);
-            padding: 2.5rem 20px;
-        }
-
-        .transformacao h2 {
-            margin-bottom: 2rem;
-        }
-
-        .transformation-grid {
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 2rem;
-            margin-bottom: 2rem;
-        }
-
-        @media (min-width: 768px) {
-            .transformation-grid {
-                grid-template-columns: 1fr 1fr;
-                gap: 3rem;
-            }
-        }
-
-        .transformation-column {
-            background-color: rgba(255, 255, 255, 0.6);
-            padding: 1.5rem;
-            border-radius: 12px;
-        }
-
-        .transformation-column h3 {
-            font-size: 18px;
-            margin-bottom: 1rem;
-            color: var(--marrom-escuro);
-            border-bottom: 2px solid var(--marrom-medio);
-            padding-bottom: 0.8rem;
-        }
-
-        .transformation-column ul {
-            list-style: none;
-            padding: 0;
-        }
-
-        .transformation-column li {
-            padding-left: 24px;
-            position: relative;
-            margin-bottom: 0.8rem;
-            font-size: 15px;
-            line-height: 1.6;
-        }
-
-        .transformation-column li:before {
-            content: "✓";
-            position: absolute;
-            left: 0;
-            color: var(--cta-verde);
-            font-weight: bold;
-            font-size: 18px;
-        }
-
-        .transformacao-destaque {
-            background-color: var(--marrom-claro);
-            color: white;
-            padding: 1.5rem;
-            border-radius: 12px;
-            font-size: 16px;
-            line-height: 1.8;
-            margin: 2rem 0;
-            text-align: center;
-        }
-
-        /* ============= SEÇÃO 5 - PROGRAMAÇÃO ============= */
-        .programacao {
-            background-color: var(--off-white);
-            padding: 2.5rem 20px;
-        }
-
-        .programacao h2 {
-            margin-bottom: 2rem;
-        }
-
-        .cards-grid {
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 1.5rem;
-        }
-
-        @media (min-width: 768px) {
-            .cards-grid {
-                grid-template-columns: 1fr 1fr;
-            }
-        }
-
-        .card {
-            background-color: white;
-            border: 1px solid var(--marrom-claro);
-            border-radius: 12px;
-            padding: 1.5rem;
-            transition: box-shadow 0.3s ease, transform 0.3s ease;
-        }
-
-        .card:hover {
-            box-shadow: 0 6px 16px rgba(62, 39, 35, 0.12);
-            transform: translateY(-4px);
-        }
-
-        .card h3 {
-            font-size: 16px;
-            margin-bottom: 0.8rem;
-            color: var(--marrom-escuro);
-        }
-
-        .card p {
-            font-size: 15px;
-            line-height: 1.6;
-        }
-
-        /* ============= SEÇÃO 6 - SEGURANÇA CLÍNICA ============= */
-        .seguranca {
-            background-color: var(--fundo-alt);
-            padding: 2.5rem 20px;
-        }
-
-        .seguranca h2 {
-            margin-bottom: 1.5rem;
-        }
-
-        .seguranca-content {
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 2rem;
-            align-items: flex-start;
-        }
-
-        @media (min-width: 768px) {
-            .seguranca-content {
-                grid-template-columns: 1fr 1fr;
-                gap: 3rem;
-            }
-        }
-
-        .seguranca ul {
-            list-style: none;
-            padding: 0;
-            margin: 1.5rem 0;
-        }
-
-        .seguranca li {
-            padding-left: 40px;
-            position: relative;
-            margin-bottom: 1rem;
-            font-size: 15px;
-            line-height: 1.6;
-        }
-
-        .seguranca li:before {
-            content: "";
-            position: absolute;
-            left: 0;
-            top: 3px;
-            width: 24px;
-            height: 24px;
-            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="%236F4E37" stroke-width="2"><path d="M12 1L3 5v6c0 6.3 9 11 9 11s9-4.7 9-11V5l-9-4z"/></svg>') no-repeat center;
-            background-size: contain;
-        }
-
-        .seguranca-image {
-            width: 100%;
-            border-radius: 12px;
-            overflow: hidden;
-        }
-
-        .seguranca-image img {
-            width: 100%;
-            height: auto;
-        }
-
-        .seguranca-destaque-final {
-            background-color: var(--marrom-medio);
-            color: white;
-            padding: 1.5rem;
-            border-radius: 12px;
-            font-size: 16px;
-            text-align: center;
-            margin-top: 2rem;
-            font-weight: 500;
-            line-height: 1.8;
-        }
-
-        /* ============= SEÇÃO 7 - AUTORIDADE ============= */
-        .autoridade {
-            background-color: var(--off-white);
-            padding: 2.5rem 20px;
-        }
-
-        .autoridade h2 {
-            margin-bottom: 2rem;
-        }
-
-        .autoridade-content {
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 2rem;
-            align-items: flex-start;
-        }
-
-        @media (min-width: 768px) {
-            .autoridade-content {
-                grid-template-columns: 1fr 1fr;
-                gap: 3rem;
-            }
-        }
-
-        .autoridade-image {
-            width: 100%;
-            border-radius: 12px;
-            overflow: hidden;
-        }
-
-        .autoridade-image img {
-            width: 100%;
-            height: auto;
-            display: block;
-        }
-
-        .autoridade-info h3 {
-            margin-bottom: 1rem;
-        }
-
-        .autoridade-info p {
-            margin-bottom: 1.5rem;
-            font-size: 16px;
-        }
-
-        .autoridade-badges {
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 1rem;
-            margin: 2rem 0;
-        }
-
-        @media (min-width: 768px) {
-            .autoridade-badges {
-                grid-template-columns: 1fr 1fr;
-            }
-        }
-
-        .autoridade-badge {
-            background-color: var(--marrom-claro);
-            color: white;
-            padding: 1rem;
-            border-radius: 8px;
-            font-size: 13px;
-            font-weight: 500;
-            text-align: center;
-            line-height: 1.5;
-        }
-
-        .autoridade-quote {
-            background-color: var(--fundo-alt);
-            border-left: 4px solid var(--marrom-medio);
-            padding: 1.5rem;
-            border-radius: 8px;
-            margin: 2rem 0;
-            font-size: 16px;
-            line-height: 1.8;
-            font-style: normal;
-            color: var(--marrom-escuro);
-        }
-
-        .autoridade-quote-author {
-            text-align: right;
-            margin-top: 0.8rem;
-            font-weight: 600;
-            font-style: normal;
-        }
-
-        .instagram-link-group {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            margin: 1.5rem 0;
-        }
-
-        .instagram-link-group a {
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            text-decoration: none;
-            color: var(--marrom-medio);
-            font-weight: 600;
-            font-size: 14px;
-            transition: color 0.3s ease;
-        }
-
-        .instagram-link-group a:hover {
-            color: var(--cta-verde);
-        }
-
-        .instagram-icon-small {
-            width: 20px;
-            height: 20px;
-            stroke: currentColor;
-        }
-
-        /* ============= SEÇÃO 8 - PARA QUEM É ============= */
-        .para-quem {
-            background-color: var(--fundo-alt2);
-            padding: 2.5rem 20px;
-        }
-
-        .para-quem h2 {
-            margin-bottom: 2rem;
-        }
-
-        .chips-container {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 1rem;
-        }
-
-        .chip {
-            display: inline-block;
-            background-color: white;
-            border: 2px solid var(--marrom-medio);
-            color: var(--marrom-escuro);
-            padding: 10px 16px;
-            border-radius: 25px;
-            font-size: 14px;
-            font-weight: 500;
-        }
-
-        /* ============= SEÇÃO 9 - OFERTA / INVESTIMENTO ============= */
-        .oferta {
-            background-color: var(--off-white);
-            padding: 2.5rem 20px;
-        }
-
-        .oferta h2 {
-            margin-bottom: 1.5rem;
-        }
-
-        .oferta-intro {
-            font-size: 16px;
-            margin-bottom: 2rem;
-            font-weight: 500;
-        }
-
-        .value-stack {
-            background-color: white;
-            border: 1px solid var(--marrom-claro);
-            border-radius: 12px;
-            padding: 1.5rem;
-            margin-bottom: 2rem;
-        }
-
-        .value-item {
-            display: flex;
-            justify-content: space-between;
-            align-items: flex-start;
-            padding: 0.8rem 0;
-            border-bottom: 1px solid var(--fundo-alt);
-            font-size: 15px;
-        }
-
-        .value-item:last-child {
-            border-bottom: none;
-        }
-
-        .value-item-name {
-            flex: 1;
-            font-weight: 400;
-        }
-
-        .value-item-price {
-            font-weight: 500;
-            color: var(--marrom-escuro);
-            min-width: 100px;
-            text-align: right;
-        }
-
-        .value-total {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 1.2rem 0;
-            border-top: 2px solid var(--marrom-claro);
-            border-bottom: 2px solid var(--marrom-claro);
-            margin: 1.5rem 0;
-            font-weight: 600;
-            font-size: 15px;
-        }
-
-        .value-total-label {
-            color: var(--marrom-escuro);
-        }
-
-        .value-total-amount {
-            font-size: 16px;
-            text-decoration: line-through;
-            color: var(--marrom-claro);
-            font-weight: 500;
-        }
-
-        .value-final {
-            text-align: center;
-            margin: 2rem 0;
-        }
-
-        .value-final-label {
-            font-size: 14px;
-            color: var(--marrom-medio);
-            margin-bottom: 0.5rem;
-            font-weight: 500;
-        }
-
-        .value-final-amount {
-            font-family: 'Archivo', sans-serif;
-            font-size: clamp(32px, 8vw, 48px);
-            font-weight: 700;
-            color: var(--cta-verde);
-            margin-bottom: 0.5rem;
-        }
-
-        .value-final-installment {
-            font-family: 'Archivo', sans-serif;
-            font-size: 18px;
-            font-weight: 700;
-            color: var(--cta-verde);
-            margin-bottom: 1.5rem;
-        }
-
-        .oferta-footer {
-            font-size: 13px;
-            color: var(--marrom-medio);
-            text-align: center;
-            margin-top: 1rem;
-        }
-
-        .vagas-limitadas {
-            background-color: var(--cta-verde);
-            color: white;
-            padding: 1rem;
-            border-radius: 8px;
-            text-align: center;
-            font-weight: 700;
-            font-size: 16px;
-            margin-bottom: 1.5rem;
-            animation: pulse 2s infinite;
-        }
-
-        @keyframes pulse {
-            0%, 100% {
-                opacity: 1;
-            }
-            50% {
-                opacity: 0.85;
-            }
-        }
-
-        /* ============= SEÇÃO 10 - BÔNUS ============= */
-        .bonus {
-            background-color: var(--fundo-alt);
-            padding: 2.5rem 20px;
-        }
-
-        .bonus h2 {
-            margin-bottom: 2rem;
-        }
-
-        .bonus-cards {
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 1.5rem;
-        }
-
-        @media (min-width: 768px) {
-            .bonus-cards {
-                grid-template-columns: 1fr 1fr;
-            }
-        }
-
-        .bonus-card {
-            background-color: white;
-            border: 2px solid var(--cta-verde);
-            border-radius: 12px;
-            padding: 1.5rem;
-        }
-
-        .bonus-card h3 {
-            color: var(--cta-verde);
-            margin-bottom: 0.8rem;
-            font-size: 18px;
-        }
-
-        .bonus-card p {
-            font-size: 15px;
-            line-height: 1.6;
-        }
-
-        /* ============= SEÇÃO 11 - INFORMAÇÕES DO EVENTO ============= */
-        .info-evento {
-            background-color: var(--off-white);
-            padding: 2.5rem 20px;
-        }
-
-        .info-evento h2 {
-            margin-bottom: 2rem;
-        }
-
-        .info-list {
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 1.2rem;
-            margin-bottom: 2rem;
-        }
-
-        .info-item {
-            display: flex;
-            gap: 1rem;
-            align-items: flex-start;
-        }
-
-        .info-icon {
-            width: 24px;
-            height: 24px;
-            flex-shrink: 0;
-            margin-top: 2px;
-            stroke: var(--marrom-medio);
-        }
-
-        .info-text {
-            font-size: 16px;
-            line-height: 1.6;
-        }
-
-        .info-text strong {
-            color: var(--marrom-escuro);
-            display: block;
-            margin-bottom: 0.2rem;
-        }
-
-        .map-container {
-            width: 100%;
-            border-radius: 12px;
-            overflow: hidden;
-            margin-top: 2rem;
-        }
-
-        .map-container iframe {
-            width: 100%;
-            height: 300px;
-            border: none;
-            border-radius: 12px;
-        }
-
-        /* ============= SEÇÃO 12 - FAQ ============= */
-        .faq {
-            background-color: var(--fundo-alt2);
-            padding: 2.5rem 20px;
-        }
-
-        .faq h2 {
-            margin-bottom: 2rem;
-        }
-
-        .accordion {
-            display: grid;
-            gap: 1rem;
-        }
-
-        .accordion-item {
-            background-color: white;
-            border: 1px solid var(--marrom-claro);
-            border-radius: 12px;
-            overflow: hidden;
-        }
-
-        .accordion-header {
-            padding: 1.2rem;
-            cursor: pointer;
-            background-color: white;
-            border: none;
-            width: 100%;
-            text-align: left;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            font-weight: 600;
-            font-family: 'Archivo', sans-serif;
-            font-size: 15px;
-            color: var(--marrom-escuro);
-            transition: background-color 0.3s ease;
-        }
-
-        .accordion-header:hover {
-            background-color: var(--fundo-alt);
-        }
-
-        .accordion-icon {
-            font-size: 18px;
-            transition: transform 0.3s ease;
-        }
-
-        .accordion-item.active .accordion-icon {
-            transform: rotate(180deg);
-        }
-
-        .accordion-body {
-            max-height: 0;
-            overflow: hidden;
-            transition: max-height 0.3s ease;
-        }
-
-        .accordion-item.active .accordion-body {
-            max-height: 500px;
-        }
-
-        .accordion-content {
-            padding: 1.2rem;
-            font-size: 15px;
-            line-height: 1.7;
-            color: var(--texto-corpo);
-        }
-
-        /* ============= SEÇÃO 13 - CTA FINAL ============= */
-        .cta-final {
-            background-color: var(--marrom-claro);
-            color: white;
-            padding: 3rem 20px;
-            text-align: center;
-        }
-
-        .cta-final h2 {
-            color: white;
-            margin-bottom: 1.5rem;
-        }
-
-        .cta-final p {
-            color: rgba(255, 255, 255, 0.95);
-            font-size: 16px;
-            margin-bottom: 2rem;
-            line-height: 1.8;
-        }
-
-        .cta-final .btn-cta {
-            background-color: var(--cta-verde);
-            margin: 0 auto 1.5rem;
-        }
-
-        .cta-final .btn-cta:hover {
-            background-color: var(--cta-verde-hover);
-        }
-
-        .cta-final-footer {
-            font-size: 14px;
-            color: rgba(255, 255, 255, 0.8);
-        }
-
-        /* ============= FOOTER ============= */
-        footer {
-            background-color: var(--marrom-escuro);
-            color: var(--off-white);
-            padding: 2rem 20px;
-            text-align: center;
-            font-size: 14px;
-        }
-
-        footer p {
-            margin: 0;
-        }
-
-        .footer-content {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: 1rem;
-        }
-
-        .footer-instagram {
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            justify-content: center;
-        }
-
-        .footer-instagram a {
-            display: flex;
-            align-items: center;
-            gap: 6px;
-            text-decoration: none;
-            color: var(--off-white);
-            transition: opacity 0.3s ease;
-        }
-
-        .footer-instagram a:hover {
-            opacity: 0.7;
-        }
-
-        .instagram-icon-footer {
-            width: 18px;
-            height: 18px;
-            stroke: var(--off-white);
-        }
-
-        /* ============= RESPONSIVIDADE ============= */
-        @media (max-width: 640px) {
-            section {
-                padding: 2rem 20px;
-            }
-
-            .small-spacing {
-                padding: 1.8rem 20px;
-            }
-
-            h1 {
-                font-size: 24px;
-            }
-
-            h2 {
-                font-size: 20px;
-            }
-
-            .hero-subheadline {
-                font-size: 16px;
-            }
-
-            .badge {
-                font-size: 12px;
-                padding: 6px 12px;
-            }
-
-            .btn-cta {
-                width: 100%;
-                padding: 14px 24px;
-            }
-
-            .transformation-grid {
-                gap: 1.5rem;
-            }
-
-            .autoridade-content {
-                gap: 1.5rem;
-            }
-
-            .value-item {
-                flex-direction: column;
-                gap: 0.5rem;
-            }
-
-            .value-total {
-                flex-direction: column;
-                gap: 0.8rem;
-                align-items: flex-start;
-            }
-
-            .map-container iframe {
-                height: 250px;
-            }
-        }
-
-        @media (min-width: 641px) and (max-width: 1024px) {
-            section {
-                padding: 2.5rem 30px;
-            }
-
-            .hero-content {
-                grid-template-columns: 1fr;
-            }
-
-            .container {
-                max-width: 700px;
-            }
-        }
-
-        @media (min-width: 1025px) {
-            section {
-                padding: 4rem 20px;
-            }
-
-            .small-spacing {
-                padding: 3.5rem 20px;
-            }
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Curso Online de Taping Pós-Parto | Conexão Maternar</title>
+<meta name="description" content="Domine o protocolo de aplicação segura de Taping Pós-Parto com Thainá Gaby, pioneira em Taping Pós-Parto em São Paulo/SP. Curso 100% online.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,500&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg-1: #FBF8F4;
+    --bg-2: #F1E8DB;
+    --bg-3: #EADFCC;
+    --white: #FFFFFF;
+    --text: #2E2016;
+    --text-light: #5A4536;
+    --brown-dark: #2E2016;
+    --brown-med: #6B4A35;
+    --brown-light: #A47B5C;
+    --border: #E2D4C0;
+    --gold: #B8903D;
+    --terracota: #A8512F;
+    --green: #3B6B4F;
+    --shadow: 0 10px 34px rgba(46,32,22,0.08);
+    --radius: 18px;
+    --radius-sm: 12px;
+  }
+
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+
+  body{
+    font-family:'Inter', sans-serif;
+    background:linear-gradient(160deg, var(--bg-1) 0%, var(--bg-2) 55%, var(--bg-3) 100%);
+    background-attachment:fixed;
+    color:var(--text);
+    line-height:1.7;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+    font-size:16px;
+  }
+
+  h1,h2,h3,h4{
+    font-family:'Fraunces', serif;
+    color:var(--brown-dark);
+    font-weight:600;
+    line-height:1.3;
+    letter-spacing:-0.01em;
+  }
+
+  h2{
+    font-size:clamp(1.7rem, 3vw, 2.4rem);
+    margin-bottom:1rem;
+    text-align:center;
+    font-weight:600;
+  }
+
+  h3{
+    font-size:clamp(1.05rem, 1.8vw, 1.25rem);
+    margin-bottom:.6rem;
+    font-weight:600;
+  }
+
+  p{color:var(--text-light); font-size:1rem;}
+
+  a{text-decoration:none;color:inherit;}
+  ul{list-style:none;}
+  img{max-width:100%;display:block;}
+
+  .container{
+    width:100%;
+    max-width:1140px;
+    margin:0 auto;
+    padding:0 24px;
+  }
+
+  .narrow{max-width:720px;}
+
+  section{padding:88px 0;}
+
+  .center{text-align:center;}
+
+  .eyebrow{
+    display:block;
+    text-align:center;
+    font-family:'Inter',sans-serif;
+    font-size:.75rem;
+    letter-spacing:3px;
+    text-transform:uppercase;
+    color:var(--brown-light);
+    font-weight:600;
+    margin-bottom:.9rem;
+  }
+
+  .section-intro{
+    text-align:center;
+    max-width:680px;
+    margin:0 auto 3.2rem auto;
+    font-size:1.05rem;
+  }
+
+  /* Divisor decorativo */
+  .divider{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:14px;
+    margin:0 auto 2.6rem auto;
+  }
+  .divider::before, .divider::after{
+    content:"";
+    width:50px;
+    height:1px;
+    background:var(--border);
+  }
+  .divider .dot{
+    width:7px;height:7px;
+    transform:rotate(45deg);
+    background:var(--brown-light);
+  }
+
+  /* BOTÕES */
+  .btn{
+    display:inline-block;
+    padding:18px 38px;
+    border-radius:50px;
+    font-family:'Inter',sans-serif;
+    font-weight:600;
+    letter-spacing:.3px;
+    font-size:.95rem;
+    text-align:center;
+    transition:all .25s ease;
+    cursor:pointer;
+    border:none;
+  }
+
+  .btn-primary{
+    background:var(--brown-dark);
+    color:var(--white);
+    box-shadow:0 8px 22px rgba(46,32,22,0.25);
+  }
+
+  .btn-primary:hover{
+    background:var(--brown-med);
+    transform:translateY(-3px);
+    box-shadow:0 14px 28px rgba(46,32,22,0.3);
+  }
+
+  .btn-large{
+    padding:20px 46px;
+    font-size:1rem;
+    width:100%;
+    max-width:440px;
+  }
+
+  .btn-small{padding:12px 22px;font-size:.78rem;}
+
+  /* HEADER */
+  .site-header{
+    position:fixed;
+    top:0;left:0;right:0;
+    z-index:999;
+    background:rgba(251,248,244,0.9);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--border);
+    transition:all .3s ease;
+  }
+
+  .header-inner{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:18px 24px;
+  }
+
+  .logo{
+    font-family:'Fraunces',serif;
+    font-size:1.1rem;
+    font-weight:600;
+    letter-spacing:.5px;
+    color:var(--brown-dark);
+  }
+  .logo span{color:var(--brown-light);font-weight:500;}
+
+  @media(max-width:600px){
+    .header-cta{padding:10px 16px;font-size:.68rem;}
+    .logo{font-size:.92rem;}
+  }
+
+  /* BADGES */
+  .badge{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    padding:9px 22px;
+    border-radius:50px;
+    font-size:.72rem;
+    letter-spacing:1.5px;
+    text-transform:uppercase;
+    font-weight:700;
+  }
+
+  .badge-gold{
+    background:rgba(184,144,61,0.12);
+    color:var(--gold);
+    border:1px solid rgba(184,144,61,0.35);
+  }
+
+  .badge-terracota{
+    background:var(--terracota);
+    color:var(--white);
+  }
+
+  /* HERO */
+  .hero{
+    padding:160px 0 70px 0;
+    text-align:center;
+  }
+
+  .hero-inner{
+    max-width:850px;
+    margin:0 auto;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:24px;
+  }
+
+  .hero h1{
+    font-size:clamp(1.8rem, 3.6vw, 2.6rem);
+  }
+
+  .subheadline{
+    font-size:clamp(1rem, 1.5vw, 1.12rem);
+    max-width:660px;
+    color:var(--text-light);
+  }
+
+  .hero-sub-note{
+    font-size:.82rem;
+    color:var(--brown-light);
+    letter-spacing:.3px;
+  }
+
+  /* SCARCITY BAR */
+  .scarcity-bar{
+    background:var(--terracota);
+    color:var(--white);
+    text-align:center;
+    padding:15px 20px;
+  }
+
+  .scarcity-bar p{
+    color:var(--white);
+    font-size:.86rem;
+    letter-spacing:.2px;
+    max-width:880px;
+    margin:0 auto;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    flex-wrap:wrap;
+  }
+
+  @media(max-width:600px){
+    .hero{padding:140px 0 50px 0;}
+    section{padding:60px 0;}
+  }
+</style>
 </head>
 <body>
 
-    <!-- ============= HEADER ============= -->
-    <header>
-        <div class="container">
-            <h1 class="header-title">Formação Presencial em Taping Pós-Parto — São Paulo</h1>
-            <div class="header-instagram">
-                <a href="https://www.instagram.com/conexaomaternar/" target="_blank" rel="noopener noreferrer">
-                    <svg class="instagram-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
-                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
-                        <circle cx="17.5" cy="6.5" r="1.5"></circle>
-                    </svg>
-                </a>
-            </div>
+<header class="site-header" id="siteHeader">
+  <div class="container header-inner">
+    <div class="logo">CONEXÃO <span>MATERNAR</span></div>
+    <a href="https://pay.kiwify.com.br/XM35BQB" target="_blank" class="btn btn-primary btn-small header-cta">Quero Minha Vaga</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container hero-inner">
+    <span class="badge badge-gold">✦ Lote de Lançamento</span>
+    <h1>Curso Online de Taping Pós-Parto: Domine o Protocolo de Aplicação Segura e atenda puérperas com precisão cirúrgica, sem medo de lesionar a pele da paciente.</h1>
+    <p class="subheadline">Aprenda os cortes exatos, o cálculo milimétrico de tensão e o raciocínio clínico completo para transformar o pós-parto em um serviço de alto valor no seu consultório, direto em aulas gravadas passo a passo.</p>
+    <a href="https://pay.kiwify.com.br/XM35BQB" target="_blank" class="btn btn-primary btn-large">Quero Dominar o Taping Pós-Parto</a>
+    <p class="hero-sub-note">Pagamento 100% seguro • Acesso imediato no seu e-mail</p>
+  </div>
+</section>
+
+<div class="scarcity-bar">
+  <p>⚠ Vagas limitadas nesta turma — ao atingir o limite de alunas, as inscrições serão encerradas para garantir o suporte de dúvidas na plataforma.</p>
+</div>
+html
+<style>
+  /* ===== PARA QUEM É ===== */
+  .for-who{background:transparent;}
+
+  .for-who-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:22px;
+    max-width:1020px;
+    margin:0 auto;
+  }
+
+  .for-who-item{
+    text-align:center;
+    background:var(--white);
+    border:1px solid var(--border);
+    border-radius:var(--radius);
+    padding:34px 24px;
+    transition:transform .25s ease, box-shadow .25s ease;
+  }
+
+  .for-who-item:hover{
+    transform:translateY(-4px);
+    box-shadow:var(--shadow);
+  }
+
+  .for-who-item .icon-wrap{
+    width:54px;height:54px;
+    margin:0 auto 18px auto;
+    border-radius:50%;
+    background:var(--bg-2);
+    display:flex;align-items:center;justify-content:center;
+  }
+
+  .for-who-item .icon-wrap svg{
+    width:26px;height:26px;
+    stroke:var(--brown-med);
+    fill:none;
+    stroke-width:1.6;
+  }
+
+  .for-who-item p{font-size:.92rem;color:var(--text);}
+  .for-who-item p strong{color:var(--brown-dark);}
+
+  .for-who-item.full{
+  grid-column:1/-1;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:20px;
+  text-align:left;
+}
+.for-who-item.full .icon-wrap{margin:0;flex-shrink:0;}
+.for-who-item.full p{max-width:520px;}
+
+  @media(max-width:900px){
+    .for-who-grid{grid-template-columns:1fr 1fr;}
+    .for-who-item.full{grid-column:1/-1;max-width:100%;}
+  }
+  @media(max-width:600px){
+    .for-who-grid{grid-template-columns:1fr;}
+  }
+
+  /* ===== BENEFÍCIOS ===== */
+  .benefits{background:transparent;}
+
+  .benefits-grid{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:24px;
+}
+
+.benefit-card{
+  flex:0 1 calc(33.333% - 24px);
+  min-width:260px;
+}
+
+  .benefit-card{
+    text-align:center;
+    background:var(--white);
+    border-radius:var(--radius);
+    padding:36px 26px;
+    box-shadow:var(--shadow);
+    position:relative;
+    overflow:hidden;
+  }
+
+  .benefit-card::before{
+    content:"";
+    position:absolute;
+    top:0;left:0;right:0;
+    height:4px;
+    background:linear-gradient(90deg, var(--gold), var(--terracota));
+  }
+
+  .benefit-card .icon-wrap{
+    width:56px;height:56px;
+    margin:0 auto 18px auto;
+    border-radius:50%;
+    background:var(--bg-2);
+    display:flex;align-items:center;justify-content:center;
+  }
+
+  .benefit-card .icon-wrap svg{
+    width:28px;height:28px;
+    stroke:var(--brown-dark);
+    fill:none;
+    stroke-width:1.5;
+  }
+
+  .benefit-card h3{font-size:1.05rem;}
+  .benefit-card p{font-size:.9rem;}
+
+  @media(max-width:900px){
+  .benefit-card{flex:0 1 calc(50% - 24px);}
+}
+@media(max-width:600px){
+  .benefit-card{flex:0 1 100%;}
+}
+
+  /* ===== RECONHECIMENTO / AUTORIDADE ===== */
+  .authority{
+    background:linear-gradient(160deg, #3A2A1C 0%, #2E2016 100%);
+    color:var(--white);
+  }
+
+  .authority .eyebrow{color:var(--gold);}
+  .authority h2{color:var(--white);}
+  .authority p{color:#DCC9AE;}
+
+  .authority-box{max-width:780px;margin:0 auto;text-align:center;}
+
+  /* Selo de cera (wax seal) */
+  .wax-seal{
+    width:84px;height:84px;
+    margin:0 auto 24px auto;
+    border-radius:50%;
+    background:radial-gradient(circle at 32% 28%, #D4AF6A 0%, var(--gold) 45%, #8E6A2A 100%);
+    display:flex;align-items:center;justify-content:center;
+    box-shadow:
+      0 6px 16px rgba(0,0,0,0.35),
+      0 0 0 3px rgba(255,255,255,0.06),
+      inset 0 2px 4px rgba(255,255,255,0.35),
+      inset 0 -3px 6px rgba(0,0,0,0.25);
+    position:relative;
+  }
+
+  .wax-seal::after{
+    content:"";
+    position:absolute;
+    inset:-6px;
+    border-radius:50%;
+    border:2px dashed rgba(184,144,61,0.35);
+  }
+
+  .wax-seal svg{
+    width:34px;height:34px;
+    stroke:#FFF8EA;
+    fill:none;
+    stroke-width:1.6;
+  }
+
+  .authority-highlight{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:18px;
+    margin-top:44px;
+  }
+
+  .authority-stat{
+    background:rgba(255,255,255,0.05);
+    border:1px solid rgba(255,255,255,0.12);
+    border-radius:var(--radius);
+    padding:26px 32px;
+    min-width:160px;
+    text-align:center;
+  }
+
+  .authority-stat .num{
+    font-family:'Fraunces',serif;
+    font-size:2rem;
+    font-weight:700;
+    color:var(--gold);
+    display:block;
+    margin-bottom:6px;
+  }
+
+  .authority-stat .label{
+    font-size:.74rem;
+    letter-spacing:1.2px;
+    text-transform:uppercase;
+    color:#CBB89E;
+  }
+
+  @media(max-width:600px){
+    .authority-highlight{gap:14px;}
+    .authority-stat{padding:20px 22px;min-width:120px;}
+  }
+
+  /* ===== MÓDULOS ===== */
+  .modules{background:transparent;}
+
+  .modules-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:24px;
+    align-items:start;
+  }
+
+  .module-card{
+    border-radius:var(--radius);
+    padding:34px 26px;
+    text-align:center;
+    border-top:4px solid transparent;
+    box-shadow:var(--shadow);
+  }
+
+  .module-card.m1{background:#FBF1E0;border-top-color:var(--gold);}
+  .module-card.m2{background:#F3E4D6;border-top-color:var(--terracota);}
+  .module-card.m3{background:var(--white);border-top-color:var(--brown-dark);}
+
+  .module-icon{
+    width:58px;height:58px;
+    margin:0 auto 16px auto;
+    border-radius:50%;
+    background:rgba(255,255,255,0.65);
+    display:flex;align-items:center;justify-content:center;
+  }
+
+  .module-icon svg{
+    width:28px;height:28px;
+    stroke:var(--brown-dark);
+    fill:none;
+    stroke-width:1.5;
+  }
+
+  .module-card .module-tag{
+    font-size:.7rem;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    color:var(--brown-light);
+    font-weight:700;
+    margin-bottom:6px;
+    display:block;
+  }
+
+  .module-card h3{font-size:1.1rem;margin-bottom:16px;}
+
+  .check-list{
+    text-align:left;
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+  }
+
+  .check-list li{
+    display:flex;
+    align-items:flex-start;
+    gap:10px;
+    font-size:.86rem;
+    color:var(--text);
+  }
+
+  .check-box{
+    flex-shrink:0;
+    width:18px;height:18px;
+    border-radius:5px;
+    border:1.5px solid var(--brown-med);
+    display:flex;align-items:center;justify-content:center;
+    margin-top:2px;
+    background:rgba(255,255,255,0.5);
+  }
+
+  .check-box svg{width:11px;height:11px;stroke:var(--brown-dark);stroke-width:3;fill:none;}
+
+  @media(max-width:900px){.modules-grid{grid-template-columns:1fr;}}
+
+  /* ===== INSTRUTORA (centralizada) ===== */
+  .instructor{background:transparent;}
+
+  .instructor-box{
+    max-width:680px;
+    margin:0 auto;
+    text-align:center;
+  }
+
+  .instructor-photo{
+    width:170px;height:170px;
+    border-radius:50%;
+    overflow:hidden;
+    margin:0 auto 24px auto;
+    box-shadow:var(--shadow);
+    border:4px solid var(--white);
+  }
+
+  .instructor-photo img{width:100%;height:100%;object-fit:cover;}
+
+  .instructor-box h3{font-size:1.4rem;margin-bottom:.3rem;}
+
+  .instructor-role{
+    font-size:.82rem;
+    color:var(--brown-light);
+    text-transform:uppercase;
+    letter-spacing:1px;
+    margin-bottom:22px;
+    font-weight:600;
+  }
+
+  .instructor-box p{font-size:.95rem;margin-bottom:14px;}
+
+  /* ===== URGÊNCIA / LANÇAMENTO ===== */
+  .launch-note{background:transparent;text-align:center;}
+
+  .launch-box{
+    max-width:720px;
+    margin:0 auto;
+    border:1px solid var(--border);
+    border-radius:var(--radius);
+    padding:44px 38px;
+    background:var(--white);
+    box-shadow:var(--shadow);
+  }
+
+  .launch-box p{font-size:.95rem;}
+  .launch-box p + p{margin-top:16px;}
+
+  /* ===== DEPOIMENTOS ===== */
+  .testimonials{background:transparent;}
+
+  .testimonials-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:24px;
+  }
+
+  .testimonial-card{
+    text-align:center;
+    background:var(--white);
+    border-radius:var(--radius);
+    padding:34px 28px;
+    box-shadow:var(--shadow);
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+  }
+
+  .testimonial-card .quote-icon{
+    width:36px;height:36px;
+    margin-bottom:14px;
+    color:var(--brown-light);
+  }
+
+  .testimonial-card .quote-icon svg{width:100%;height:100%;stroke:currentColor;fill:none;stroke-width:1.4;}
+
+  .testimonial-card p.text{
+    font-size:.9rem;
+    color:var(--text);
+    margin-bottom:20px;
+  }
+
+  .testimonial-author{
+    font-size:.85rem;
+    font-weight:600;
+    color:var(--brown-dark);
+    border-top:1px solid var(--border);
+    padding-top:14px;
+    width:100%;
+  }
+
+  .testimonial-author span{
+    display:block;
+    font-weight:400;
+    color:var(--brown-light);
+    font-size:.78rem;
+    margin-top:2px;
+  }
+
+  @media(max-width:900px){.testimonials-grid{grid-template-columns:1fr;}}
+</style>
+
+<section class="for-who">
+  <div class="container">
+    <span class="eyebrow">Para quem é este curso</span>
+    <h2>Direcionado a quem busca segurança técnica no puerpério</h2>
+    <div class="divider"><span class="dot"></span></div>
+    <p class="section-intro">Este curso online é direcionado exclusivamente a profissionais e estudantes que buscam segurança técnica definitiva no atendimento ao puerpério.</p>
+
+    <div class="for-who-grid">
+      <div class="for-who-item">
+        <div class="icon-wrap">
+          <svg viewBox="0 0 24 24"><path d="M6 12a6 6 0 0 1 12 0v3a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4v-3z"/><path d="M9 9V7a3 3 0 0 1 6 0v2"/></svg>
         </div>
-    </header>
-
-    <!-- ============= BOTÃO FLUTUANTE WHATSAPP ============= -->
-    <a href="https://wa.me/5511945911300?text=Tenho%20uma%20d%C3%BAvida%20sobre%20a%20forma%C3%A7%C3%A3o%20presencial%20em%20Taping%20P%C3%B3s-Parto" target="_blank" class="whatsapp-btn" title="Fale conosco no WhatsApp">
-        <svg class="whatsapp-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.272-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.67-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.076 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421-7.403h-.004a9.87 9.87 0 00-4.961 1.484c-3.06 2.057-4.986 5.435-4.986 9.057 0 5.355 4.372 9.702 9.717 9.702h.003c5.346 0 9.717-4.347 9.717-9.702 0-5.355-4.37-9.702-9.717-9.702m8.25 18.025c-7.645 0-13.858-6.229-13.858-13.9S2.604.325 10.25.325s13.857 6.23 13.857 13.9-6.213 13.9-13.857 13.9"/>
-        </svg>
-    </a>
-
-    <!-- ============= SEÇÃO 1 - HERO ============= -->
-    <section class="hero">
-        <div class="container">
-            <div class="hero-tag">Formação Presencial em Taping Pós-Parto — São Paulo</div>
-            
-            <div class="hero-content">
-                <div class="hero-text">
-                    <h1>Para profissionais que querem faturar R$10.000 por mês aplicando Taping Pós-Parto com segurança — mesmo sem nunca ter feito uma aplicação real.</h1>
-                    
-                    <p class="hero-subheadline">Um dia inteiro, mão na massa, direto com quem é pioneira da técnica em São Paulo e já realizou mais de 800 atendimentos reais. Você sai daqui sabendo aplicar, sabendo cobrar e sabendo vender.</p>
-                    
-                    <div class="hero-badges">
-                        <span class="badge">03 de Outubro de 2026</span>
-                        <span class="badge">Das 9h às 18h</span>
-                        <span class="badge">Anália Franco, SP</span>
-                        <span class="badge">Turma pequena</span>
-                    </div>
-
-                    <a href="https://wa.me/5511945911300?text=Quero%20garantir%20minha%20vaga%20na%20Forma%C3%A7%C3%A3o%20Presencial%20em%20Taping%20P%C3%B3s-Parto%20e%20finalizar%20minha%20inscri%C3%A7%C3%A3o!" target="_blank" class="btn-cta">QUERO GARANTIR MINHA VAGA</a>
-                </div>
-
-                <div class="hero-image">
-                    <img src="foto-thaina-aplicando-taping.jpg" alt="Thainá aplicando Taping Pós-Parto em modelo real">
-                </div>
-            </div>
+        <p><strong>Fisioterapeutas e Fisioterapeutas Pélvicas</strong> que buscam acelerar a reabilitação tecidual e muscular pós-parto com respaldo clínico.</p>
+      </div>
+      <div class="for-who-item">
+        <div class="icon-wrap">
+          <svg viewBox="0 0 24 24"><path d="M12 21s-7-4.35-9.5-8.5C.5 8.5 3 5 6.5 5c2 0 3.5 1.5 5.5 3.5C14 6.5 15.5 5 17.5 5 21 5 23.5 8.5 21.5 12.5 19 16.65 12 21 12 21z"/></svg>
         </div>
-    </section>
-
-    <!-- ============= SEÇÃO 2 - IDENTIFICAÇÃO ============= -->
-    <section class="identificacao">
-        <div class="container">
-            <h2>Deixa eu te perguntar uma coisa</h2>
-            
-            <p>Quantas vezes você já viu um vídeo de Taping Pós-Parto, achou incrível, salvou no "quero aprender", e nunca aplicou de verdade?</p>
-            
-            <p>Não é falta de conhecimento. É falta de mão treinada, de alguém corrigindo sua tensão, seu corte, seu posicionamento, em tempo real, numa aplicação de verdade.</p>
-            
-            <p><strong>Se você:</strong></p>
-            
-            <ul>
-                <li>Já estudou a técnica, mas na hora de aplicar em paciente real, trava</li>
-                <li>Tem medo de errar a tensão e comprometer a pele da paciente</li>
-                <li>Não sabe cobrar por isso, ou faz de brinde pra não errar</li>
-                <li>Vê colegas sendo bem remuneradas oferecendo esse serviço, enquanto você segue insegura para começar</li>
-                <li>Quer ser referência em Saúde da Mulher na sua região, mas ainda não tem esse diferencial</li>
-            </ul>
-
-            <div class="identificacao-destaque">
-                Você não precisa de mais um vídeo. Precisa de um dia inteiro com a mão sendo corrigida.
-            </div>
+        <p><strong>Doulas e Enfermeiras</strong> que acompanham puérperas e querem agregar um serviço de alívio e suporte imediato no pós-parto.</p>
+      </div>
+      <div class="for-who-item">
+        <div class="icon-wrap">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v1"/></svg>
         </div>
-    </section>
-
-    <!-- ============= SEÇÃO 3 - DIFERENÇA ENTRE SABER E CONFIAR ============= -->
-    <section class="diferenca">
-        <div class="container">
-            <h2>A diferença entre saber e confiar</h2>
-            
-            <p>Existe uma diferença entre entender a técnica e confiar na sua própria mão quando a paciente está na sua frente.</p>
-            
-            <p>Essa confiança nasce de um jeito só: alguém ao seu lado, olhando exatamente onde você está posicionando os dedos, ajustando a tensão que você aplicou, corrigindo o ângulo antes que aquele erro se torne hábito.</p>
-            
-            <p>É ter alguém pegando na sua mão e mostrando, na prática, o que nenhuma tela sozinha ensina: quanto de tensão é suficiente, o momento certo de soltar a fita, como ler a pele antes mesmo de tocar nela.</p>
-            
-            <p>É exatamente essa correção em tempo real que a Formação Presencial entrega: um dia inteiro para você destravar de verdade, com alguém corrigindo sua mão até isso se tornar segurança.</p>
+        <p><strong>Esteticistas e Profissionais da Saúde da Mulher</strong> que desejam estruturar um novo serviço rentável e diferenciado no mercado.</p>
+      </div>
+      <div class="for-who-item">
+        <div class="icon-wrap">
+          <svg viewBox="0 0 24 24"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.5 3 3 6 3s6-1.5 6-3v-5"/></svg>
         </div>
-    </section>
-
-    <!-- ============= SEÇÃO 4 - TRANSFORMAÇÃO ============= -->
-    <section class="transformacao">
-        <div class="container">
-            <h2>O que muda em você depois desse dia</h2>
-            
-            <div class="transformation-grid">
-                <div class="transformation-column">
-                    <h3>Antes</h3>
-                    <ul>
-                        <li>Insegura para aplicar em paciente real</li>
-                        <li>Medo de lesionar a pele ou errar a tensão</li>
-                        <li>Sem saber quanto cobrar pela técnica</li>
-                        <li>Vendo colegas sendo bem remuneradas com algo que você também domina, ou quase</li>
-                        <li>Sem diferencial claro no mercado de Saúde da Mulher</li>
-                    </ul>
-                </div>
-
-                <div class="transformation-column">
-                    <h3>Depois da Formação</h3>
-                    <ul>
-                        <li>Aplica com segurança técnica, sabendo tensão, corte e direção</li>
-                        <li>Preserva a integridade da pele da paciente em qualquer tecido pós-parto</li>
-                        <li>Sai com proposta comercial pronta para vender o serviço</li>
-                        <li>Tem uma rede de contato, o grupo da turma, para trocar caso clínico</li>
-                        <li>Se posiciona como referência em Taping Pós-Parto na sua região</li>
-                        <li>Entende a estrutura para transformar isso em R$10.000 por mês</li>
-                    </ul>
-                </div>
-            </div>
-
-            <div class="transformacao-destaque">
-                Você sai desse dia com mais do que um curso concluído: sai com um serviço novo dentro do seu consultório, pronto para ser oferecido.
-            </div>
-
-            <div style="text-align: center;">
-                <a href="https://wa.me/5511945911300?text=Quero%20garantir%20minha%20vaga%20na%20Forma%C3%A7%C3%A3o%20Presencial%20em%20Taping%20P%C3%B3s-Parto%20e%20finalizar%20minha%20inscri%C3%A7%C3%A3o!" target="_blank" class="btn-cta">QUERO ESSA TRANSFORMAÇÃO</a>
-            </div>
+        <p><strong>Estudantes do último ano</strong> que planejam entrar no mercado dominando uma técnica prática de alta procura.</p>
+      </div>
+      <div class="for-who-item full">
+        <div class="icon-wrap">
+          <svg viewBox="0 0 24 24"><path d="M12 9v4"/><circle cx="12" cy="16.5" r=".5"/><path d="M10.3 3.9L2.7 17a2 2 0 0 0 1.7 3h15.2a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg>
         </div>
-    </section>
+        <p><strong>Profissionais que já atendem pós-parto</strong>, mas travam na hora de aplicar a fita por medo de errar a tensão ou gerar lesões na pele da paciente.</p>
+      </div>
+    </div>
+  </div>
+</section>
 
-    <!-- ============= SEÇÃO 5 - PROGRAMAÇÃO ============= -->
-    <section class="programacao">
-        <div class="container">
-            <h2>O que você vai vivenciar</h2>
-            
-            <div class="cards-grid">
-                <div class="card">
-                    <h3>Módulo 1 — Fundamentos com Segurança Clínica</h3>
-                    <p>Anatomia aplicada, mecanismos de ação, avaliação da pele, indicações e contraindicações reais.</p>
-                </div>
+<section class="benefits">
+  <div class="container">
+    <span class="eyebrow">O que você ganha</span>
+    <h2>Benefícios reais na sua prática clínica</h2>
+    <div class="divider"><span class="dot"></span></div>
+    <p class="section-intro">Mais do que aprender a aplicar fitas, você desenvolve o raciocínio clínico completo por trás de cada atendimento.</p>
 
-                <div class="card">
-                    <h3>Módulo 2 — Raciocínio Clínico na Prática</h3>
-                    <p>Como decidir o protocolo certo para cesárea e parto normal, e os erros que comprometem a pele e o resultado da aplicação.</p>
-                </div>
+    <div class="benefits-grid">
+      <div class="benefit-card">
+        <div class="icon-wrap"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r=".5"/></svg></div>
+        <h3>Execução Técnica Sem Hesitação</h3>
+        <p>Você domina a tensão, o corte e o direcionamento corretos da fita em cesáreas e partos normais.</p>
+      </div>
+      <div class="benefit-card">
+        <div class="icon-wrap"><svg viewBox="0 0 24 24"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6l8-4z"/></svg></div>
+        <h3>Preservação Total da Pele</h3>
+        <p>Elimine o risco de bolhas e dermatites de tração com critérios rigorosos de avaliação tecidual.</p>
+      </div>
+      <div class="benefit-card">
+        <div class="icon-wrap"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3"/></svg></div>
+        <h3>Da Teoria à Prática Real</h3>
+        <p>Filmagens em planos fechados mostram o manuseio das mãos e a ancoragem precisa da fita.</p>
+      </div>
+      <div class="benefit-card">
+        <div class="icon-wrap"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 7-7"/><path d="M14 8h6v6"/></svg></div>
+        <h3>Faturamento Estruturado</h3>
+        <p>Uma nova fonte de renda no consultório, com critérios claros de precificação e apresentação.</p>
+      </div>
+      <div class="benefit-card">
+        <div class="icon-wrap"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
+        <h3>Estudo no Seu Ritmo</h3>
+        <p>Acesso imediato às aulas gravadas para rever os protocolos quantas vezes precisar.</p>
+      </div>
+    </div>
+  </div>
+</section>
 
-                <div class="card">
-                    <h3>Módulo 3 — Mão na Massa</h3>
-                    <p>Aplicação prática, em dupla entre as próprias alunas, com correção individual da sua técnica, tensão e posicionamento.</p>
-                </div>
+<section class="authority">
+  <div class="container authority-box">
+    <div class="wax-seal">
+      <svg viewBox="0 0 24 24"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6l8-4z"/><path d="M9 12l2 2 4-4"/></svg>
+    </div>
+    <span class="eyebrow">Reconhecimento de Mercado</span>
+    <h2>O padrão de segurança clínica validado em mais de 800 atendimentos reais</h2>
+    <p>No cuidado pós-parto, a pele da puérpera passa por alterações hormonais, vasculares e de elasticidade severas. A aplicação incorreta de fitas elásticas gera flictenas, dermatites por tração e dor — comprometendo a integridade física da paciente e a reputação do profissional.</p>
+    <p>A metodologia de Thainá Gaby, pela Conexão Maternar em São Paulo, tornou-se referência por priorizar o raciocínio biológico em vez de reproduzir "desenhos prontos" da internet — respeitando rigorosamente as Linhas de Langer e a diferenciação exata entre parto vaginal e cesariana.</p>
 
-                <div class="card">
-                    <h3>Módulo 4 — Do Consultório ao Faturamento</h3>
-                    <p>Como estruturar o serviço na sua rotina e comunicar valor, com a Aula Bônus de Proposta Comercial.</p>
-                </div>
+    <div class="authority-highlight">
+      <div class="authority-stat">
+        <span class="num">800+</span>
+        <span class="label">Atendimentos Reais</span>
+      </div>
+      <div class="authority-stat">
+        <span class="num">1ª</span>
+        <span class="label">Pioneira em SP</span>
+      </div>
+      <div class="authority-stat">
+        <span class="num">12 Meses</span>
+        <span class="label">De Acesso ao Curso</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="modules">
+  <div class="container">
+    <span class="eyebrow">Conteúdo Programático</span>
+    <h2>O que você vai dominar, módulo a módulo</h2>
+    <div class="divider"><span class="dot"></span></div>
+    <p class="section-intro">Um passo a passo estruturado, da fundamentação teórica até a execução prática detalhada.</p>
+
+    <div class="modules-grid">
+      <div class="module-card m1">
+        <div class="module-icon"><svg viewBox="0 0 24 24"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6l8-4z"/></svg></div>
+        <span class="module-tag">Módulo 01</span>
+        <h3>Fundamentos e Segurança Clínica</h3>
+        <ul class="check-list">
+          <li><span class="check-box"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Anatomia e fisiologia do tecido no pós-parto.</li>
+          <li><span class="check-box"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Mecanismos do taping na redução de edema.</li>
+          <li><span class="check-box"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Critérios de avaliação de risco e contraindicação.</li>
+          <li><span class="check-box"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Preparação da pele contra intercorrências.</li>
+        </ul>
+      </div>
+
+      <div class="module-card m2">
+        <div class="module-icon"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M9 7h6M9 11h6M9 15h3"/></svg></div>
+        <span class="module-tag">Módulo 02</span>
+        <h3>Raciocínio Clínico e Protocolos</h3>
+        <ul class="check-list">
+          <li><span class="check-box"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Protocolo para pós-parto vaginal.</li>
+          <li><span class="check-box"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Protocolo para pós-cesárea e suporte abdominal.</li>
+          <li><span class="check-box"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Erros de tensão que geram flictenas.</li>
+          <li><span class="check-box"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Retirada segura para a paciente.</li>
+        </ul>
+      </div>
+
+      <div class="module-card m3">
+        <div class="module-icon"><svg viewBox="0 0 24 24"><path d="M9 3L5 7l4 4"/><path d="M5 7h9a5 5 0 0 1 5 5v1"/><path d="M15 21l4-4-4-4"/><path d="M19 17h-9a5 5 0 0 1-5-5v-1"/></svg></div>
+        <span class="module-tag">Módulo 03</span>
+        <h3>Prática Passo a Passo em Detalhes</h3>
+        <ul class="check-list">
+          <li><span class="check-box"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Demonstrações com ângulos aproximados de corte.</li>
+          <li><span class="check-box"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Aplicação dos cortes (I, FAN) e sua função clínica.</li>
+          <li><span class="check-box"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Controle de tensão para ancoragem segura.</li>
+          <li><span class="check-box"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Simulação de atendimento completo.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="instructor">
+  <div class="container instructor-box">
+    <div class="instructor-photo">
+      <!-- SUBSTITUIR: foto profissional da Thainá Gaby -->
+      <img src="foto-thaina.jpg" alt="Thainá Gaby - Fisioterapeuta e Fundadora da Conexão Maternar">
+    </div>
+    <span class="eyebrow">Sobre a Instrutora</span>
+    <h3>Thainá Gaby</h3>
+    <p class="instructor-role">Fisioterapeuta especialista em Saúde da Mulher e pioneira em Taping Pós-Parto em São Paulo/SP</p>
+    <p>Com mais de 800 atendimentos reais conduzidos no puerpério imediato e tardio, Thainá construiu uma metodologia baseada em prática clínica diária, e não em teorias abstratas.</p>
+    <p>Pós-graduada na área e fundadora da Conexão Maternar, foi uma das primeiras profissionais a sistematizar e ensinar a aplicação segura de bandagens elásticas com foco na preservação tecidual da puérpera.</p>
+    <p>O método nasceu dos desafios da beira do leito e do consultório: o controle de tensão, o momento certo de intervir em partos normais e cesarianas, e os critérios exatos para blindar a pele da mulher contra lesões.</p>
+  </div>
+</section>
+
+<section class="launch-note">
+  <div class="container">
+    <div class="launch-box">
+      <span class="eyebrow">Condição Especial de Lançamento Digital</span>
+      <p>O mercado de Saúde da Mulher está em expansão, e a demanda por profissionais capacitados em reabilitação pós-parto imediata cresce a cada semana. Enquanto vídeos soltos na internet geram dúvidas e insegurança, esta oportunidade reúne o protocolo clínico validado em mais de 800 atendimentos em um formato 100% online.</p>
+      <p>O acesso com as condições e os bônus inclusos nesta página está condicionado a este período de abertura de vagas. Ao atingir o limite de alunas da turma, as inscrições serão encerradas para garantir o suporte de dúvidas na plataforma.</p>
+    </div>
+  </div>
+</section>
+
+<section class="testimonials">
+  <div class="container">
+    <span class="eyebrow">Prova Social</span>
+    <h2>Quem já aplicou o método, aprova</h2>
+    <div class="divider"><span class="dot"></span></div>
+    <p class="section-intro">Depoimentos reais de profissionais que superaram a insegurança técnica com o protocolo Conexão Maternar.</p>
+
+    <div class="testimonials-grid">
+      <div class="testimonial-card">
+        <div class="quote-icon"><svg viewBox="0 0 24 24"><path d="M7 7h4v6a4 4 0 0 1-4 4H6"/><path d="M15 7h4v6a4 4 0 0 1-4 4h-1"/></svg></div>
+        <p class="text">Eu tinha pavor de criar bolha na paciente. No curso da Thainá, o módulo de fundamentos mudou minha visão. Apliquei na minha primeira puérpera de cesárea e o resultado foi perfeito, sem nenhuma intercorrência.</p>
+        <div class="testimonial-author">Mariana S.<span>Fisioterapeuta Pélvica</span></div>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="quote-icon"><svg viewBox="0 0 24 24"><path d="M7 7h4v6a4 4 0 0 1-4 4H6"/><path d="M15 7h4v6a4 4 0 0 1-4 4h-1"/></svg></div>
+        <p class="text">O diferencial é que o curso não mostra só "como colar a fita". Ele ensina a pensar — diferenciar parto normal e cesárea, respeitando as linhas de cicatrização. Valeu cada centavo.</p>
+        <div class="testimonial-author">Carla M.<span>Enfermeira Obstétrica</span></div>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="quote-icon"><svg viewBox="0 0 24 24"><path d="M7 7h4v6a4 4 0 0 1-4 4H6"/><path d="M15 7h4v6a4 4 0 0 1-4 4h-1"/></svg></div>
+        <p class="text">As aulas gravadas com demonstração prática me deram a segurança que eu precisava. A certeza de não estar prejudicando a paciente é impagável.</p>
+        <div class="testimonial-author">Juliana F.<span>Doula e Profissional da Saúde da Mulher</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+html
+<style>
+  /* ===== ACESSO E SUPORTE ===== */
+  .access{background:transparent;}
+
+  .access-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:22px;
+    max-width:980px;
+    margin:0 auto;
+  }
+
+  .access-item{
+    text-align:center;
+    background:var(--white);
+    border:1px solid var(--border);
+    border-radius:var(--radius);
+    padding:32px 26px;
+  }
+
+  .access-item .icon-wrap{
+    width:50px;height:50px;
+    margin:0 auto 16px auto;
+    border-radius:50%;
+    background:var(--bg-2);
+    display:flex;align-items:center;justify-content:center;
+  }
+
+  .access-item .icon-wrap svg{
+    width:24px;height:24px;
+    stroke:var(--brown-med);
+    fill:none;
+    stroke-width:1.6;
+  }
+
+  .access-item h3{font-size:1rem;}
+  .access-item p{font-size:.9rem;}
+
+  @media(max-width:768px){.access-grid{grid-template-columns:1fr;}}
+
+  /* ===== SETAS DE FLUXO ===== */
+  .flow{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    flex-wrap:wrap;
+    max-width:900px;
+    margin:0 auto 60px auto;
+  }
+
+  .flow-step{
+    background:var(--white);
+    border:1px solid var(--border);
+    border-radius:50px;
+    padding:12px 24px;
+    font-size:.85rem;
+    font-weight:600;
+    color:var(--brown-dark);
+  }
+
+  .flow-arrow{
+    color:var(--brown-light);
+    font-size:1.1rem;
+  }
+
+  @media(max-width:600px){
+    .flow{flex-direction:column;}
+    .flow-arrow{transform:rotate(90deg);}
+  }
+
+  /* ===== OFERTA ===== */
+  .offer{
+    background:linear-gradient(160deg, #3A2A1C 0%, #2E2016 100%);
+  }
+
+  .offer .eyebrow{color:var(--gold);}
+  .offer h2{color:var(--white);}
+
+  .offer-box{
+    max-width:680px;
+    margin:0 auto;
+    background:var(--white);
+    border-radius:var(--radius);
+    padding:48px 40px;
+    box-shadow:0 24px 60px rgba(0,0,0,0.3);
+  }
+
+  .offer-items{margin-bottom:28px;}
+
+  .offer-item{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    gap:16px;
+    padding:18px 0;
+    border-bottom:1px solid var(--border);
+    text-align:left;
+  }
+
+  .offer-item:last-child{border-bottom:none;}
+
+  .offer-item-info{display:flex;align-items:flex-start;gap:14px;}
+
+  .offer-item-info .mini-icon{
+    flex-shrink:0;
+    width:34px;height:34px;
+    border-radius:8px;
+    background:var(--bg-2);
+    display:flex;align-items:center;justify-content:center;
+  }
+  .offer-item-info .mini-icon svg{width:17px;height:17px;stroke:var(--brown-dark);fill:none;stroke-width:1.6;}
+
+  .offer-item-info h4{
+    font-family:'Fraunces',serif;
+    font-size:.98rem;
+    color:var(--brown-dark);
+    margin-bottom:4px;
+    font-weight:600;
+  }
+
+  .offer-item-info p{font-size:.84rem;color:var(--text-light);}
+
+  .offer-item-value{
+    font-size:.84rem;
+    color:#B0A090;
+    white-space:nowrap;
+    font-weight:600;
+    text-decoration:line-through;
+    padding-top:2px;
+  }
+
+  .offer-total{text-align:center;padding-top:8px;}
+
+  .total-value-old{
+    font-family:'Inter',sans-serif;
+    font-size:1.2rem;
+    color:#B0A090;
+    text-decoration:line-through;
+    display:block;
+    margin-bottom:16px;
+    font-weight:600;
+  }
+
+  .offer-final-label{
+    font-size:.78rem;
+    text-transform:uppercase;
+    letter-spacing:1.5px;
+    color:var(--brown-light);
+    font-weight:700;
+    margin-bottom:10px;
+  }
+
+  /* PREÇO - alinhado e em verde */
+  .price-tag{
+    display:inline-flex;
+    align-items:baseline;
+    gap:4px;
+    font-family:'Inter',sans-serif;
+    font-variant-numeric:tabular-nums;
+    color:var(--green);
+    margin-bottom:6px;
+  }
+
+  .price-currency{font-size:1.4rem;font-weight:700;}
+  .price-value{font-size:3rem;font-weight:800;letter-spacing:-1px;}
+  .price-cents{font-size:1.4rem;font-weight:700;}
+  .price-suffix{font-size:.95rem;font-weight:500;color:var(--text-light);margin-left:4px;}
+
+  .offer-installment{
+    font-size:.95rem;
+    color:var(--text-light);
+    margin-bottom:30px;
+  }
+
+  .offer-box .btn-large{margin:0 auto;display:block;}
+
+  .offer-note{
+    text-align:center;
+    font-size:.78rem;
+    color:var(--text-light);
+    margin-top:16px;
+  }
+
+  @media(max-width:600px){
+    .offer-box{padding:34px 22px;}
+    .price-value{font-size:2.3rem;}
+    .price-currency, .price-cents{font-size:1.1rem;}
+  }
+
+  /* ===== GARANTIA (selo de cera com escudo) ===== */
+  .guarantee{background:transparent;}
+
+  .guarantee-box{
+    max-width:760px;
+    margin:0 auto;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    text-align:center;
+    background:var(--white);
+    border-radius:var(--radius);
+    padding:50px 40px;
+    box-shadow:var(--shadow);
+  }
+
+  .guarantee-seal{
+    width:110px;height:110px;
+    margin-bottom:24px;
+    border-radius:50%;
+    background:radial-gradient(circle at 32% 28%, #4F8A68 0%, var(--green) 45%, #244A35 100%);
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    box-shadow:
+      0 8px 20px rgba(59,107,79,0.35),
+      inset 0 2px 4px rgba(255,255,255,0.3),
+      inset 0 -3px 6px rgba(0,0,0,0.25);
+    position:relative;
+  }
+
+  .guarantee-seal::after{
+    content:"";
+    position:absolute;
+    inset:-7px;
+    border-radius:50%;
+    border:2px dashed rgba(59,107,79,0.3);
+  }
+
+  .guarantee-seal svg{
+    width:36px;height:36px;
+    stroke:#F3FBF6;
+    fill:none;
+    stroke-width:1.6;
+    margin-bottom:2px;
+  }
+
+  .guarantee-seal .seal-days{
+    font-family:'Fraunces',serif;
+    font-size:.78rem;
+    font-weight:700;
+    color:#F3FBF6;
+    letter-spacing:.5px;
+  }
+
+  .guarantee-text h3{margin-bottom:10px;}
+  .guarantee-text p{font-size:.93rem;max-width:560px;}
+
+  @media(max-width:600px){
+    .guarantee-box{padding:34px 24px;}
+  }
+
+  /* ===== CTA SECUNDÁRIO ===== */
+  .cta-secondary{background:transparent;text-align:center;}
+
+  .cta-secondary-box{max-width:680px;margin:0 auto;}
+
+  .cta-list{
+  display:flex;
+  flex-direction:column;
+  width:fit-content;
+  gap:14px;
+  text-align:left;
+  margin:26px auto 32px auto;
+}
+
+  .cta-list li{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    font-size:.95rem;
+    color:var(--text);
+  }
+
+  .cta-check{
+    flex-shrink:0;
+    width:22px;height:22px;
+    border-radius:6px;
+    background:var(--green);
+    display:flex;align-items:center;justify-content:center;
+  }
+  .cta-check svg{width:13px;height:13px;stroke:#fff;stroke-width:3;fill:none;}
+
+  /* ===== FAQ ===== */
+  .faq{background:transparent;}
+
+  .faq-list{max-width:760px;margin:0 auto;}
+
+  .faq-item{
+    background:var(--white);
+    border:1px solid var(--border);
+    border-radius:var(--radius-sm);
+    margin-bottom:14px;
+    overflow:hidden;
+  }
+
+  .faq-question{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:16px;
+    padding:22px 26px;
+    cursor:pointer;
+    font-weight:600;
+    font-size:.95rem;
+    color:var(--brown-dark);
+    font-family:'Fraunces',serif;
+  }
+
+  .faq-question .icon{
+    flex-shrink:0;
+    width:28px;height:28px;
+    border-radius:50%;
+    border:1px solid var(--brown-light);
+    display:flex;align-items:center;justify-content:center;
+    font-size:.9rem;
+    transition:transform .3s ease;
+    color:var(--brown-light);
+  }
+
+  .faq-item.active .faq-question .icon{transform:rotate(45deg);}
+
+  .faq-answer{max-height:0;overflow:hidden;transition:max-height .35s ease;}
+
+  .faq-answer-inner{
+    padding:0 26px 22px 26px;
+    font-size:.9rem;
+    color:var(--text-light);
+    text-align:left;
+  }
+
+  /* ===== URGÊNCIA FINAL ===== */
+  .final-urgency{
+    background:linear-gradient(160deg, #3A2A1C 0%, #2E2016 100%);
+    color:var(--white);
+    text-align:center;
+  }
+
+  .final-urgency h2{color:var(--white);}
+  .final-urgency p{color:#DCC9AE;}
+  .final-urgency .eyebrow{color:var(--terracota);}
+
+  .final-urgency-box{max-width:700px;margin:0 auto;}
+
+  .final-urgency .btn-primary{
+    background:var(--white);
+    color:var(--brown-dark);
+    margin-top:24px;
+  }
+
+  .final-urgency .btn-primary:hover{
+    background:var(--gold);
+    color:var(--white);
+  }
+
+  /* ===== FOOTER ===== */
+  footer{
+    background:#241709;
+    color:#CBB89E;
+    padding:44px 0 32px 0;
+    text-align:center;
+  }
+
+  footer .footer-logo{
+    font-family:'Fraunces',serif;
+    color:var(--white);
+    font-size:1.1rem;
+    margin-bottom:16px;
+  }
+
+  footer .footer-social{margin-bottom:20px;}
+
+  footer .footer-social a{
+    color:var(--white);
+    font-size:.85rem;
+    border:1px solid rgba(255,255,255,0.2);
+    padding:9px 20px;
+    border-radius:50px;
+    display:inline-block;
+    transition:all .25s ease;
+  }
+
+  footer .footer-social a:hover{
+    background:var(--white);
+    color:var(--brown-dark);
+  }
+
+  footer .footer-legal{
+    font-size:.74rem;
+    color:#8C7560;
+    line-height:1.7;
+  }
+
+  /* ===== WHATSAPP FLUTUANTE ===== */
+  .whatsapp-float{
+    position:fixed;
+    bottom:22px;right:22px;
+    z-index:1000;
+    width:60px;height:60px;
+    background:#25D366;
+    border-radius:50%;
+    display:flex;align-items:center;justify-content:center;
+    box-shadow:0 8px 24px rgba(0,0,0,0.25);
+    transition:transform .25s ease;
+    animation:pulse 2.4s infinite;
+  }
+
+  .whatsapp-float:hover{transform:scale(1.08);}
+  .whatsapp-float svg{width:30px;height:30px;}
+
+  @keyframes pulse{
+    0%{box-shadow:0 0 0 0 rgba(37,211,102,0.45);}
+    70%{box-shadow:0 0 0 14px rgba(37,211,102,0);}
+    100%{box-shadow:0 0 0 0 rgba(37,211,102,0);}
+  }
+
+  @media(max-width:600px){
+    .whatsapp-float{width:54px;height:54px;bottom:16px;right:16px;}
+    .whatsapp-float svg{width:26px;height:26px;}
+  }
+</style>
+
+<section class="access">
+  <div class="container">
+    <span class="eyebrow">Dinâmica do Curso</span>
+    <h2>Como funciona na prática</h2>
+    <div class="divider"><span class="dot"></span></div>
+    <p class="section-intro">Veja como é simples estudar e aplicar o método no seu dia a dia profissional.</p>
+
+    <div class="flow">
+      <span class="flow-step">Pagamento Aprovado</span>
+      <span class="flow-arrow">→</span>
+      <span class="flow-step">Acesso Liberado</span>
+      <span class="flow-arrow">→</span>
+      <span class="flow-step">Estudo no Seu Ritmo</span>
+      <span class="flow-arrow">→</span>
+      <span class="flow-step">Aplicação Segura</span>
+    </div>
+
+    <div class="access-grid">
+      <div class="access-item">
+        <div class="icon-wrap"><svg viewBox="0 0 24 24"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg></div>
+        <h3>Acesso Imediato</h3>
+        <p>Assim que o pagamento for aprovado, os dados de login e senha chegam automaticamente no seu e-mail.</p>
+      </div>
+      <div class="access-item">
+        <div class="icon-wrap"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h8M8 15h4"/></svg></div>
+        <h3>Plataforma Otimizada</h3>
+        <p>Assista no computador, tablet ou celular e revise os vídeos nos intervalos dos atendimentos.</p>
+      </div>
+      <div class="access-item">
+        <div class="icon-wrap"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+        <h3>Área Exclusiva de Dúvidas</h3>
+        <p>Espaço direto sob cada aula para registrar dúvidas técnicas, com suporte da equipe.</p>
+      </div>
+      <div class="access-item">
+        <div class="icon-wrap"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
+        <h3>1 Ano de Acesso</h3>
+        <p>12 meses para rever o passo a passo e consultar os protocolos sempre que surgir um caso desafiador.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="offer" id="oferta">
+  <div class="container">
+    <span class="eyebrow">Investimento</span>
+    <h2>Tudo o que está incluso no Curso Online de Taping Pós-Parto</h2>
+
+    <div class="offer-box">
+      <div class="offer-items">
+        <div class="offer-item">
+          <div class="offer-item-info">
+            <div class="mini-icon"><svg viewBox="0 0 24 24"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6l8-4z"/></svg></div>
+            <div>
+              <h4>Curso Completo Taping Pós-Parto</h4>
+              <p>Aulas gravadas em alta definição: dos fundamentos do puerpério aos cortes e tensões.</p>
             </div>
+          </div>
+          <div class="offer-item-value">R$ 997,00</div>
         </div>
-    </section>
-
-    <!-- ============= SEÇÃO 6 - SEGURANÇA CLÍNICA ============= -->
-    <section class="seguranca">
-        <div class="container">
-            <h2>Aplicar com segurança protege a pele da sua paciente e a sua reputação clínica</h2>
-            
-            <div class="seguranca-content">
-                <div class="seguranca-text">
-                    <p>A maioria dos erros em Taping vem de tensão errada ou direção errada.</p>
-                    
-                    <p><strong>Aqui você aprende, na prática, com correção em tempo real, a:</strong></p>
-                    
-                    <ul>
-                        <li>Avaliar a pele antes de qualquer aplicação</li>
-                        <li>Escolher a tensão correta para cada tecido e fase do pós-parto</li>
-                        <li>Manter a integridade da pele da paciente do início ao fim</li>
-                        <li>Aplicar com segurança técnica e clínica, sem depender de achismo</li>
-                    </ul>
-                </div>
-
-                <div class="seguranca-image">
-                    <img src="foto-thaina-aplicando-taping2.jpg" alt="Detalhe da aplicação segura de Taping Pós-Parto">
-                </div>
+        <div class="offer-item">
+          <div class="offer-item-info">
+            <div class="mini-icon"><svg viewBox="0 0 24 24"><path d="M10.3 3.9L2.7 17a2 2 0 0 0 1.7 3h15.2a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4"/></svg></div>
+            <div>
+              <h4>Guia de Intercorrências e Cuidados com a Pele</h4>
+              <p>Protocolo visual de prevenção de bolhas e orientações de remoção segura.</p>
             </div>
-
-            <div class="seguranca-destaque-final">
-                Essa é a diferença entre saber aplicar Taping e ser referência em Taping Pós-Parto.
-            </div>
+          </div>
+          <div class="offer-item-value">R$ 397,00</div>
         </div>
-    </section>
-
-    <!-- ============= SEÇÃO 7 - AUTORIDADE ============= -->
-    <section class="autoridade">
-        <div class="container">
-            <h2>Quem vai te ensinar</h2>
-            
-            <div class="autoridade-content">
-                <div class="autoridade-image">
-                    <img src="foto-thaina-perfil.jpg" alt="Thainá Gaby — Pioneira do Taping Pós-Parto em São Paulo">
-                </div>
-
-                <div class="autoridade-info">
-                    <h3>Thainá Gaby — Pioneira do Taping Pós-Parto em São Paulo</h3>
-                    
-                    <p>Mais de 800 atendimentos reais. Não são vídeos nem teoria de artigo, são mais de 800 pacientes reais, com todas as variações que só a prática clínica ensina.</p>
-
-                    <div class="autoridade-badges">
-                        <div class="autoridade-badge">Fisioterapeuta especializada em Saúde da Mulher, pós-graduada na área</div>
-                        <div class="autoridade-badge">Uma das primeiras profissionais a aplicar e ensinar Taping Pós-Parto de forma estruturada em São Paulo</div>
-                        <div class="autoridade-badge">Atende diariamente mulheres no pós-parto imediato e tardio</div>
-                        <div class="autoridade-badge">Metodologia construída a partir da prática, dos acertos e, principalmente, dos ajustes em atendimento real</div>
-                    </div>
-
-                    <div class="autoridade-quote">
-                        "Recomendo sempre que a aplicação seja praticada em pacientes-modelo e que o aperfeiçoamento seja constante, isso vale para qualquer técnica que aprendemos. Por isso essa formação é presencial: eu quero corrigir sua mão antes de você levar isso pro seu consultório."
-                        <div class="autoridade-quote-author">— Thainá</div>
-                    </div>
-
-                    <div class="instagram-link-group">
-                        <a href="https://www.instagram.com/conexaomaternar/" target="_blank" rel="noopener noreferrer">
-                            <svg class="instagram-icon-small" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
-                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
-                                <circle cx="17.5" cy="6.5" r="1.5"></circle>
-                            </svg>
-                            Siga @conexaomaternar no Instagram
-                        </a>
-                    </div>
-                </div>
+        <div class="offer-item">
+          <div class="offer-item-info">
+            <div class="mini-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M9 14l-2 7 5-3 5 3-2-7"/></svg></div>
+            <div>
+              <h4>Certificado de Conclusão Profissional</h4>
+              <p>Comprovação de formação técnica para o seu currículo e consultório.</p>
             </div>
+          </div>
+          <div class="offer-item-value">R$ 97,00</div>
         </div>
-    </section>
+      </div>
 
-    <!-- ============= SEÇÃO 8 - PARA QUEM É ============= -->
-    <section class="para-quem">
-        <div class="container">
-            <h2>Essa formação é para você que é, ou quer ser:</h2>
-            
-            <div class="chips-container">
-                <span class="chip">Fisioterapeuta</span>
-                <span class="chip">Fisioterapeuta Pélvica</span>
-                <span class="chip">Doula</span>
-                <span class="chip">Enfermeira</span>
-                <span class="chip">Profissional da Saúde da Mulher</span>
-                <span class="chip">Estudante do último ano na saúde</span>
-                <span class="chip">Profissional que já atende pós-parto</span>
-            </div>
+      <div class="offer-total">
+        <span class="total-value-old">R$ 1.491,00</span>
+        <p class="offer-final-label">Nesta condição especial de lançamento, o investimento é de</p>
+        <div class="price-tag">
+          <span class="price-currency">R$</span>
+          <span class="price-value">697</span>
+          <span class="price-cents">,00</span>
+          <span class="price-suffix">à vista</span>
         </div>
-    </section>
+        <p class="offer-installment">ou 12x de R$ 72,09 no cartão</p>
+        <a href="https://pay.kiwify.com.br/XM35BQB" target="_blank" class="btn btn-primary btn-large">Garantir Minha Vaga no Curso Online</a>
+        <p class="offer-note">Pagamento 100% seguro via cartão, PIX ou boleto. Acesso imediato no seu e-mail.</p>
+      </div>
+    </div>
+  </div>
+</section>
 
-    <!-- ============= SEÇÃO 9 - OFERTA / INVESTIMENTO ============= -->
-    <section class="oferta">
-        <div class="container">
-            <h2>Investimento</h2>
+<section class="guarantee">
+  <div class="container">
+    <div class="guarantee-box">
+      <div class="guarantee-seal">
+        <svg viewBox="0 0 24 24"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6l8-4z"/></svg>
+        <span class="seal-days">7 DIAS</span>
+      </div>
+      <h3>Garantia Incondicional de 7 Dias</h3>
+      <p>A inscrição no curso possui risco zero. Se dentro de 7 dias você considerar que o método, as demonstrações práticas ou os protocolos clínicos não atendem às suas expectativas, basta solicitar o reembolso pela plataforma de pagamento. O valor é devolvido integralmente, sem burocracia.</p>
+    </div>
+  </div>
+</section>
 
-            <div class="vagas-limitadas">
-                ⚡ VAGAS LIMITADAS — TURMA PEQUENA COM CORREÇÃO INDIVIDUAL
-            </div>
-            
-            <p class="oferta-intro">Turma pequena, com correção prática individual em cada aplicação, por isso as inscrições são conduzidas com atenção especial a cada profissional.</p>
+<section class="cta-secondary">
+  <div class="container cta-secondary-box">
+    <span class="eyebrow">Chegou a Hora</span>
+    <h2>Domine a técnica definitiva de Taping Pós-Parto e atenda com total segurança clínica</h2>
+    <p>Você não precisa continuar na tentativa e erro nem adiar atendimentos por receio de prejudicar a puérpera. O domínio exato de tensões, cortes e fisiologia da pele está disponível em um passo a passo estruturado, pronto para ser implementado na sua prática profissional.</p>
 
-            <div class="value-stack">
-                <div class="value-item">
-                    <span class="value-item-name">Formação Presencial completa — 8h de teoria e prática supervisionada</span>
-                    <span class="value-item-price">R$ 2.200,00</span>
-                </div>
-                <div class="value-item">
-                    <span class="value-item-name">Kit completo de material técnico (tapings e tesouras)</span>
-                    <span class="value-item-price">R$ 200,00</span>
-                </div>
-                <div class="value-item">
-                    <span class="value-item-name">Coffee break durante o dia de formação</span>
-                    <span class="value-item-price">R$ 80,00</span>
-                </div>
-                <div class="value-item">
-                    <span class="value-item-name">Técnica Supervisionada</span>
-                    <span class="value-item-price">R$ 1.000,00</span>
-                </div>
-                <div class="value-item">
-                    <span class="value-item-name">Certificado de participação</span>
-                    <span class="value-item-price">R$ 47,00</span>
-                </div>
-                <div class="value-item">
-                    <span class="value-item-name"><strong>Bônus — Aula de Proposta Comercial</strong></span>
-                    <span class="value-item-price">R$ 297,00</span>
-                </div>
-                <div class="value-item">
-                    <span class="value-item-name"><strong>Bônus — Grupo exclusivo da turma com suporte</strong></span>
-                    <span class="value-item-price">R$ VALOR INESTIMÁVEL </span>
-                </div>
+    <ul class="cta-list">
+      <li><span class="cta-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Acesso imediato às aulas gravadas</li>
+      <li><span class="cta-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>1 ano de acesso para rever as aplicações</li>
+      <li><span class="cta-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Suporte a dúvidas técnicas na plataforma</li>
+      <li><span class="cta-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Certificado de conclusão incluso</li>
+    </ul>
 
-                <div class="value-total">
-                    <span class="value-total-label">Valor total:</span>
-                    <span class="value-total-amount">R$ 3.824,00</span>
-                </div>
-            </div>
+    <div class="price-tag">
+      <span class="price-currency">R$</span>
+      <span class="price-value">697</span>
+      <span class="price-cents">,00</span>
+      <span class="price-suffix">à vista</span>
+    </div>
+    <p class="offer-installment">ou 12x de R$ 72,09 no cartão</p>
+    <a href="https://pay.kiwify.com.br/XM35BQB" target="_blank" class="btn btn-primary btn-large">Garantir Minha Vaga no Curso Online</a>
+    <p class="offer-note">Ambiente 100% seguro. Liberação imediata no seu e-mail.</p>
+  </div>
+</section>
 
-            <div class="value-final">
-                <div class="value-final-label">Você investe apenas:</div>
-                <div class="value-final-amount">R$ 1.497,00</div>
-                <div class="value-final-installment">ou até 12x de R$ 145,00</div>
-            </div>
+<section class="faq">
+  <div class="container">
+    <span class="eyebrow">Dúvidas Frequentes</span>
+    <h2>Perguntas Frequentes</h2>
+    <div class="divider"><span class="dot"></span></div>
 
-            <div style="text-align: center; margin-bottom: 1.5rem;">
-                <a href="https://wa.me/5511945911300?text=Quero%20garantir%20minha%20vaga%20na%20Forma%C3%A7%C3%A3o%20Presencial%20em%20Taping%20P%C3%B3s-Parto%20e%20finalizar%20minha%20inscri%C3%A7%C3%A3o!" target="_blank" class="btn-cta btn-cta-full">GARANTIR MINHA VAGA AGORA</a>
-            </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <div class="faq-question">O curso é totalmente online? Como recebo o acesso?<span class="icon">+</span></div>
+        <div class="faq-answer"><div class="faq-answer-inner">Sim, o curso é 100% digital e composto por aulas gravadas. Assim que o pagamento for aprovado, você recebe os dados de acesso diretamente no e-mail cadastrado para começar a estudar imediatamente.</div></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">Por quanto tempo terei acesso às aulas?<span class="icon">+</span></div>
+        <div class="faq-answer"><div class="faq-answer-inner">Você terá acesso completo por 1 ano (12 meses), podendo rever todos os módulos e protocolos quantas vezes julgar necessário, no seu próprio ritmo.</div></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">Sou estudante do último ano, posso fazer o curso?<span class="icon">+</span></div>
+        <div class="faq-answer"><div class="faq-answer-inner">Sim. O conteúdo abrange desde os fundamentos fisiológicos do puerpério até a prática das bandagens. Estudantes da área da saúde podem se capacitar e concluir a graduação com domínio de uma técnica de alta demanda.</div></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">Nunca apliquei Taping antes. Vou conseguir aprender apenas com aulas gravadas?<span class="icon">+</span></div>
+        <div class="faq-answer"><div class="faq-answer-inner">Sim. As aulas práticas foram filmadas com planos fechados, mostrando o manuseio dos rolos, os tipos de corte, a preparação tecidual e a dosagem exata de tensão da fita — ideal para quem está começando do zero ou já travou por insegurança.</div></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">O curso ensina a aplicar em cesárea e parto normal?<span class="icon">+</span></div>
+        <div class="faq-answer"><div class="faq-answer-inner">Sim. Há um módulo dedicado às particularidades de cada via de parto, respeitando as fases de cicatrização e as Linhas de Langer.</div></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">Como funciona o suporte para dúvidas?<span class="icon">+</span></div>
+        <div class="faq-answer"><div class="faq-answer-inner">Abaixo de cada aula existe um campo de comentários. Você registra sua dúvida e nossa equipe técnica responde diretamente na plataforma.</div></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">O curso emite certificado?<span class="icon">+</span></div>
+        <div class="faq-answer"><div class="faq-answer-inner">Sim. Ao concluir todas as aulas, você acessa o Certificado de Conclusão para comprovação curricular e técnica.</div></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">E se eu achar que o curso não é para mim?<span class="icon">+</span></div>
+        <div class="faq-answer"><div class="faq-answer-inner">Você conta com Garantia Incondicional de 7 dias. Basta solicitar o reembolso na plataforma para receber 100% do valor de volta.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
 
-            <p class="oferta-footer">Material técnico completo já incluso, fornecido pela Conexão Maternar. Certificado incluso.</p>
-        </div>
-    </section>
+<section class="final-urgency">
+  <div class="container final-urgency-box">
+    <span class="eyebrow">Decisão Clínica</span>
+    <h2>A integridade da pele da sua paciente depende da sua precisão clínica hoje</h2>
+    <p>O pós-parto é uma das fases de maior vulnerabilidade tecidual e emocional da mulher. Reproduzir tutoriais genéricos sem compreender a fisiologia e a tração correta coloca a paciente em risco direto de intercorrências.</p>
+    <p>Garanta sua vaga agora e tenha acesso imediato ao método Conexão Maternar.</p>
+    <a href="https://pay.kiwify.com.br/XM35BQB" target="_blank" class="btn btn-primary btn-large">Quero Me Inscrever no Curso Agora</a>
+  </div>
+</section>
 
-    <!-- ============= SEÇÃO 10 - BÔNUS ============= -->
-    <section class="bonus">
-        <div class="container">
-            <h2>Além da formação, você ainda leva</h2>
-            
-            <div class="bonus-cards">
-                <div class="bonus-card">
-                    <h3>Aula de Proposta Comercial</h3>
-                    <p>Como estruturar, precificar e apresentar esse serviço para a paciente sem parecer caro, e sem trabalhar de graça nunca mais.</p>
-                </div>
+<footer>
+  <div class="container">
+    <div class="footer-logo">CONEXÃO MATERNAR</div>
+    <div class="footer-social">
+      <a href="https://www.instagram.com/conexaomaternar/" target="_blank">@conexaomaternar</a>
+    </div>
+    <p class="footer-legal">
+      CONEXÃO MATERNAR CLINIC LTDA<br>
+      Todos os direitos reservados © 2026<br>  
+    </p>
+  </div>
+</footer>
 
-                <div class="bonus-card">
-                    <h3>Grupo da Turma</h3>
-                    <p>Espaço exclusivo para tirar dúvida, trocar caso clínico e continuar evoluindo depois do curso.</p>
-                </div>
-            </div>
-        </div>
-    </section>
+<a href="https://wa.me/5511945911300?text=Ol%C3%A1!%20Tenho%20uma%20d%C3%BAvida%20sobre%20o%20Curso%20Online%20de%20Taping%20P%C3%B3s-Parto." target="_blank" class="whatsapp-float" aria-label="Fale conosco no WhatsApp">
+  <svg viewBox="0 0 32 32" fill="white" xmlns="http://www.w3.org/2000/svg">
+    <path d="M16.004 2.667c-7.364 0-13.333 5.969-13.333 13.333 0 2.353.615 4.56 1.692 6.48L2.667 29.333l7.027-1.843a13.26 13.26 0 0 0 6.31 1.607h.006c7.364 0 13.333-5.969 13.333-13.333S23.368 2.667 16.004 2.667zm7.787 18.887c-.332.933-1.645 1.707-2.693 1.933-.716.153-1.65.276-4.797-1.03-4.027-1.667-6.62-5.753-6.82-6.02-.193-.267-1.627-2.167-1.627-4.133s1.027-2.933 1.393-3.333c.332-.367.72-.46.96-.46.24 0 .48.003.69.013.22.013.517-.083.807.616.332.8.113 2.76.153 2.96.047.2.153.46-.04.733-.24.333-.36.533-.593.76-.247.24-.507.527-.213 1.027.3.5 1.333 2.2 2.86 3.567 1.967 1.747 3.633 2.287 4.147 2.533.52.253.823.213 1.133-.08.307-.293 1.267-1.48 1.6-1.98.333-.5.667-.413 1.12-.247.46.167 2.907 1.373 3.4 1.62.493.247.82.373.94.58.12.207.12 1.213-.213 2.147z"/>
+  </svg>
+</a>
 
-    <!-- ============= SEÇÃO 11 - INFORMAÇÕES DO EVENTO ============= -->
-    <section class="info-evento">
-        <div class="container">
-            <h2>Formação Presencial em Taping Pós-Parto</h2>
-            
-            <div class="info-list">
-                <div class="info-item">
-                    <svg class="info-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                        <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
-                        <line x1="16" y1="2" x2="16" y2="6"></line>
-                        <line x1="8" y1="2" x2="8" y2="6"></line>
-                        <line x1="3" y1="10" x2="21" y2="10"></line>
-                    </svg>
-                    <div class="info-text">
-                        <strong>Data:</strong> 03 de Outubro de 2026, Domingo
-                    </div>
-                </div>
+<script>
+  document.querySelectorAll('.faq-item').forEach(item => {
+    const question = item.querySelector('.faq-question');
+    const answer = item.querySelector('.faq-answer');
 
-                <div class="info-item">
-                    <svg class="info-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                        <circle cx="12" cy="12" r="10"></circle>
-                        <polyline points="12 6 12 12 16 14"></polyline>
-                    </svg>
-                    <div class="info-text">
-                        <strong>Horário:</strong> Das 9h às 18h
-                    </div>
-                </div>
+    question.addEventListener('click', () => {
+      const isActive = item.classList.contains('active');
 
-                <div class="info-item">
-                    <svg class="info-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
-                        <circle cx="12" cy="10" r="3"></circle>
-                    </svg>
-                    <div class="info-text">
-                        <strong>Local:</strong> Rua Barão do Serro Largo, 332, São Paulo, SP
-                    </div>
-                </div>
+      document.querySelectorAll('.faq-item').forEach(other => {
+        other.classList.remove('active');
+        other.querySelector('.faq-answer').style.maxHeight = null;
+      });
 
-                <div class="info-item">
-                    <svg class="info-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
-                        <circle cx="9" cy="7" r="4"></circle>
-                        <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
-                        <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
-                    </svg>
-                    <div class="info-text">
-                        <strong>Turma:</strong> Pequena, com correção prática individual
-                    </div>
-                </div>
+      if(!isActive){
+        item.classList.add('active');
+        answer.style.maxHeight = answer.scrollHeight + "px";
+      }
+    });
+  });
 
-                <div class="info-item">
-                    <svg class="info-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                        <path d="M9 11l3 3L22 4"></path>
-                        <path d="M20 12v7a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
-                    </svg>
-                    <div class="info-text">
-                        <strong>Certificado:</strong> Incluso
-                    </div>
-                </div>
-            </div>
-
-            <div class="map-container">
-                <iframe src="https://www.google.com/maps?q=Rua+Bar%C3%A3o+do+Serro+Largo,+332,+S%C3%A3o+Paulo+-+SP&output=embed" allowfullscreen="" loading="lazy"></iframe>
-            </div>
-        </div>
-    </section>
-
-    <!-- ============= SEÇÃO 12 - FAQ ============= -->
-    <section class="faq">
-        <div class="container">
-            <h2>Perguntas frequentes</h2>
-            
-            <div class="accordion">
-                <div class="accordion-item">
-                    <button class="accordion-header">
-                        Preciso levar algo?
-                        <span class="accordion-icon">▼</span>
-                    </button>
-                    <div class="accordion-body">
-                        <div class="accordion-content">
-                            O material técnico completo (tapings e tesouras) já está incluso, fornecido pela Conexão Maternar. Traga apenas roupa confortável.
-                        </div>
-                    </div>
-                </div>
-
-                <div class="accordion-item">
-                    <button class="accordion-header">
-                        Sou estudante, posso participar?
-                        <span class="accordion-icon">▼</span>
-                    </button>
-                    <div class="accordion-body">
-                        <div class="accordion-content">
-                            Sim, para estudantes do último ano de graduação em áreas da saúde com base em anatomia.
-                        </div>
-                    </div>
-                </div>
-
-                <div class="accordion-item">
-                    <button class="accordion-header">
-                        Vou sair sabendo aplicar de verdade?
-                        <span class="accordion-icon">▼</span>
-                    </button>
-                    <div class="accordion-body">
-                        <div class="accordion-content">
-                            Sim. O foco do dia é prática supervisionada, com correção individual em cada aplicação.
-                        </div>
-                    </div>
-                </div>
-
-                <div class="accordion-item">
-                    <button class="accordion-header">
-                        Por que a turma é pequena?
-                        <span class="accordion-icon">▼</span>
-                    </button>
-                    <div class="accordion-body">
-                        <div class="accordion-content">
-                            Porque o objetivo é corrigir a técnica de cada aluna pessoalmente. Isso exige atenção individual, e é exatamente esse o diferencial da formação.
-                        </div>
-                    </div>
-                </div>
-
-                <div class="accordion-item">
-                    <button class="accordion-header">
-                        E se eu não puder ir presencialmente?
-                        <span class="accordion-icon">▼</span>
-                    </button>
-                    <div class="accordion-body">
-                        <div class="accordion-content">
-                            Essa formação é exclusivamente presencial, porque a correção em tempo real é o que muda o jogo na sua segurança para aplicar.
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ============= SEÇÃO 13 - CTA FINAL ============= -->
-    <section class="cta-final">
-        <div class="container">
-            <h2>Você pode continuar assistindo vídeo sobre Taping por mais um ano</h2>
-            
-            <p>Ou pode dedicar um único dia para sair com a mão treinada, a técnica corrigida, uma proposta comercial pronta e uma rede de apoio, pronta para começar a faturar com isso.</p>
-
-            <a href="https://wa.me/5511945911300?text=Quero%20garantir%20minha%20vaga%20na%20Forma%C3%A7%C3%A3o%20Presencial%20em%20Taping%20P%C3%B3s-Parto%20e%20finalizar%20minha%20inscri%C3%A7%C3%A3o!" target="_blank" class="btn-cta btn-cta-full">SIM, QUERO PARTICIPAR</a>
-
-            <p class="cta-final-footer">03 de Outubro, Anália Franco, São Paulo</p>
-        </div>
-    </section>
-
-    <!-- ============= FOOTER ============= -->
-    <footer>
-        <div class="container">
-            <div class="footer-content">
-                <p>Conexão Maternar Clinic LTDA | Desde 2023</p>
-                <div class="footer-instagram">
-                    <a href="https://www.instagram.com/conexaomaternar/" target="_blank" rel="noopener noreferrer">
-                        <svg class="instagram-icon-footer" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
-                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
-                            <circle cx="17.5" cy="6.5" r="1.5"></circle>
-                        </svg>
-                        @conexaomaternar
-                    </a>
-                </div>
-            </div>
-        </div>
-    </footer>
-
-    <!-- ============= JAVASCRIPT - ACCORDION ============= -->
-    <script>
-        // Accordion functionality
-        const accordionHeaders = document.querySelectorAll('.accordion-header');
-
-        accordionHeaders.forEach(header => {
-            header.addEventListener('click', function() {
-                const accordionItem = this.closest('.accordion-item');
-                const isActive = accordionItem.classList.contains('active');
-
-                // Close all accordion items
-                document.querySelectorAll('.accordion-item').forEach(item => {
-                    item.classList.remove('active');
-                });
-
-                // Open clicked accordion item if it wasn't active
-                if (!isActive) {
-                    accordionItem.classList.add('active');
-                }
-            });
-        });
-
-        // Smooth scroll behavior for anchor links
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                const target = document.querySelector(this.getAttribute('href'));
-                if (target) {
-                    target.scrollIntoView({
-                        behavior: 'smooth'
-                    });
-                }
-            });
-        });
-    </script>
+  const header = document.getElementById('siteHeader');
+  window.addEventListener('scroll', () => {
+    if(window.scrollY > 30){
+      header.style.boxShadow = "0 4px 16px rgba(46,32,22,0.08)";
+    } else {
+      header.style.boxShadow = "none";
+    }
+  });
+</script>
 
 </body>
 </html>
