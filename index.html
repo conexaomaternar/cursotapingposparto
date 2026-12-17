@@ -29,6 +29,9 @@
         --line: #e3d7c4;
         --shadow: 0 14px 32px rgba(59, 42, 31, .09);
         --shadow-lg: 0 24px 48px rgba(59, 42, 31, .13);
+        --ext-bg-1: #f4e7d2;
+        --ext-bg-2: #ecd9ba;
+        --ext-line: #d9bd8f;
         color-scheme: light;
       }
       @media (prefers-color-scheme: dark) {
@@ -46,6 +49,9 @@
           --line: #463527;
           --shadow: 0 14px 32px rgba(0, 0, 0, .35);
           --shadow-lg: 0 24px 48px rgba(0, 0, 0, .45);
+          --ext-bg-1: #38291b;
+          --ext-bg-2: #2c2014;
+          --ext-line: #6b5136;
           color-scheme: dark;
         }
       }
@@ -354,6 +360,87 @@
       .offer .today + .btn { margin-top: 26px; }
 
       /* ---------- Extensão Presencial ---------- */
+      #extensao-presencial { scroll-margin-top: 24px; }
+      .ext-panel {
+        /* Degradê premium bem visível: marrom profundo -> dourado quente -> marrom,
+           com brilho dourado diagonal e nos cantos */
+        background:
+          radial-gradient(980px 620px at 108% -6%, rgba(240, 203, 128, .88), rgba(196, 148, 74, .42) 40%, transparent 68%),
+          radial-gradient(860px 640px at -12% 106%, rgba(222, 178, 102, .62), rgba(160, 116, 56, .30) 46%, transparent 70%),
+          linear-gradient(118deg, transparent 0%, transparent 30%, rgba(243, 212, 150, .30) 44%, rgba(255, 238, 200, .46) 52%, rgba(243, 212, 150, .20) 60%, transparent 74%),
+          linear-gradient(155deg, #160c06 0%, #2e1a0d 20%, #5c3a1b 40%, #96692e 56%, #b98a44 64%, #5a3718 82%, #1c1008 100%);
+        border: 1px solid rgba(232, 200, 138, .85);
+        border-radius: 32px;
+        box-shadow:
+          inset 0 1px 0 rgba(255, 236, 200, .28),
+          inset 0 0 0 1px rgba(255, 232, 190, .08),
+          0 32px 64px rgba(43, 27, 15, .32);
+        padding: 52px 44px 48px;
+        color: #f7ecda;
+      }
+      /* Texto sobre o degradê premium: creme e dourado claro, alto contraste */
+      .ext-panel .eyebrow { color: #f2d49c; }
+      .ext-panel .eyebrow .star { color: #e8c88a; }
+      .ext-panel h2, .ext-panel .ext-sub { color: #fff8ec; }
+      .ext-panel h2 em { color: #f6dcab; }
+      .ext-panel .prose p { color: #f7ecd9; }
+      .ext-panel .prose p strong { color: #fffdf7; }
+      /* Sombra suave para o texto creme seguir legível sobre a faixa dourada */
+      .ext-panel .eyebrow, .ext-panel h2, .ext-panel .ext-sub,
+      .ext-panel .prose p, .ext-panel .ext-closing, .ext-panel .ext-note,
+      .ext-panel .ext-hero-photo figcaption,
+      .ext-panel .ext-gallery figcaption {
+        text-shadow: 0 1px 3px rgba(24, 13, 5, .55), 0 2px 16px rgba(24, 13, 5, .45);
+      }
+      .ext-panel .ext-hero-photo figcaption,
+      .ext-panel .ext-gallery figcaption { color: #f7e3bc; }
+      .ext-panel .ext-hero-photo img,
+      .ext-panel .ext-gallery img {
+        border-color: rgba(216, 178, 106, .55);
+        box-shadow: 0 22px 44px rgba(20, 11, 5, .42);
+      }
+      .ext-panel .ext-closing { color: #fbeed3; }
+      .ext-panel .ext-note { color: #f3e2c2; }
+      .ext-panel .ext-note strong { color: #ffe9bd !important; }
+      .ext-hero {
+        display: grid; grid-template-columns: 1.02fr .98fr;
+        gap: 44px; align-items: center;
+      }
+      .ext-hero-text .prose { text-align: left; margin: 0; }
+      .ext-hero-text h2 { margin-bottom: 18px; }
+      .ext-hero-photo, .ext-gallery figure { margin: 0; }
+      .ext-hero-photo img {
+        width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: center;
+        border-radius: 24px; border: 1px solid var(--ext-line);
+        box-shadow: var(--shadow-lg); background: var(--surface-2);
+      }
+      .ext-hero-photo figcaption, .ext-gallery figcaption {
+        text-align: center; font-size: .9rem; font-weight: 700;
+        color: var(--brown); padding-top: 12px; line-height: 1.4;
+      }
+      .ext-gallery {
+        display: grid; grid-template-columns: repeat(3, 1fr);
+        gap: 16px; margin-top: 44px;
+      }
+      .ext-gallery img {
+        width: 100%; height: auto; aspect-ratio: 8 / 9; object-fit: cover; object-position: center;
+        border-radius: 20px; border: 1px solid var(--ext-line);
+        box-shadow: var(--shadow); background: var(--surface-2);
+      }
+      @media (max-width: 860px) {
+        .ext-panel { padding: 38px 26px 40px; border-radius: 26px; }
+        .ext-hero { grid-template-columns: 1fr; gap: 28px; }
+        .ext-hero-text { text-align: center; }
+        .ext-hero-text .prose { text-align: center; margin: 0 auto; }
+        .ext-gallery { grid-template-columns: repeat(2, 1fr); gap: 12px; margin-top: 34px; }
+        .ext-gallery .fig-sala { grid-column: 1 / -1; }
+        .ext-gallery .fig-sala img { aspect-ratio: 16 / 10; object-position: center 38%; }
+        .ext-gallery figcaption { font-size: .82rem; }
+      }
+      @media (max-width: 560px) {
+        .ext-panel { padding: 32px 18px 34px; border-radius: 22px; }
+        .ext-hero-photo img { aspect-ratio: 4 / 4.6; }
+      }
       .ext-sub {
         font-family: "Instrument Serif", Georgia, serif; font-weight: 400;
         font-size: clamp(1.7rem, 4.2vw, 2.15rem); letter-spacing: .02em;
@@ -947,13 +1034,35 @@
 
       <!-- ============ EXTENSÃO PRESENCIAL ============ -->
       <section id="extensao-presencial">
-        <div class="center">
-          <p class="eyebrow"><span class="star" aria-hidden="true">✦</span> Extensão Presencial</p>
-          <h2>Quer levar seu aprendizado para a <em>prática presencial?</em></h2>
+       <div class="ext-panel">
+        <div class="ext-hero">
+          <div class="ext-hero-text">
+            <p class="eyebrow"><span class="star" aria-hidden="true">✦</span> Extensão Presencial</p>
+            <h2>Quer levar seu aprendizado para a <em>prática presencial?</em></h2>
+            <div class="prose">
+              <p>O conhecimento técnico é o primeiro passo. A experiência prática permite aprofundar sua execução e desenvolver ainda mais segurança na aplicação.</p>
+              <p>Por isso, além da formação online, você também pode escolher nossa <strong>Extensão Presencial em Taping Pós-Parto</strong>: uma experiência complementar para colocar o protocolo em prática com acompanhamento direto da Dra. Thainá Gaby.</p>
+            </div>
+          </div>
+          <figure class="ext-hero-photo">
+            <img src="assets/ext-turma-certificados.jpg" width="900" height="1125" alt="Turma da prática presencial com certificados, ao lado da Dra. Thainá Gaby de jaleco branco" loading="eager" decoding="async" />
+            <figcaption>Turma da prática presencial com a Dra. Thainá Gaby</figcaption>
+          </figure>
         </div>
-        <div class="prose" style="margin-top:8px;">
-          <p>O conhecimento técnico é o primeiro passo. A experiência prática permite aprofundar sua execução e desenvolver ainda mais segurança na aplicação.</p>
-          <p>Por isso, além da formação online, você também pode escolher nossa <strong>Extensão Presencial em Taping Pós-Parto</strong>: uma experiência complementar para colocar o protocolo em prática com acompanhamento direto da Dra. Thainá Gaby.</p>
+
+        <div class="ext-gallery">
+          <figure class="fig-sala">
+            <img src="assets/ext-sala-pratica.jpg" width="900" height="1013" alt="Sala da prática presencial com macas, Dra. Thainá Gaby ensinando em pé enquanto alunas praticam" loading="eager" decoding="async" />
+            <figcaption>Prática supervisionada, com a Dra. Thainá ao lado</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/ext-aplicacao-1.jpg" width="800" height="901" alt="Aluna concentrada aplicando a bandagem de taping com as mãos durante a prática presencial" loading="eager" decoding="async" />
+            <figcaption>Aplicação orientada em cada etapa</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/ext-aplicacao-2.jpg" width="800" height="900" alt="Aluna ajustando a bandagem de taping com atenção durante a prática presencial" loading="eager" decoding="async" />
+            <figcaption>Cortes, ancoragem e tensão corrigidos de perto</figcaption>
+          </figure>
         </div>
 
         <h3 class="ext-sub">O que você vai vivenciar?</h3>
@@ -1031,6 +1140,7 @@
             <span>QUERO MINHA FORMAÇÃO COM PRÁTICA PRESENCIAL</span>
           </a>
         </div>
+       </div>
       </section>
 
       <!-- ============ CTA FINAL ============ -->
